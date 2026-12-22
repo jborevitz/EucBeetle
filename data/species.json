@@ -1,0 +1,2732 @@
+[
+ {
+  "n": "aequalis",
+  "g": "red",
+  "a": "Glossy orange-red to red-brown. Some have broad dark streaks on the wing covers.",
+  "lg": "",
+  "l": "",
+  "e": "",
+  "h": "",
+  "ap": [
+   {
+    "i": "43092749",
+    "w": "Martin Lagerwey",
+    "c": "CC-BY-NC-SA",
+    "o": "29216e47-8061-4189-8344-788ef2eadbad",
+    "d": "2018-01-18",
+    "f": "094"
+   },
+   {
+    "i": "43094699",
+    "w": "Martin Lagerwey",
+    "c": "CC-BY-NC-SA",
+    "o": "0878703d-48e7-4cc4-9dab-e98123e2f1f5",
+    "d": "2017-01-03",
+    "f": "113"
+   }
+  ],
+  "lp": [],
+  "r": 13,
+  "t": 4
+ },
+ {
+  "n": "agricola",
+  "g": "olive",
+  "a": "Olive, golden-brown or near-black with fine pitted rows. A red-orange rim along the wing covers is common, strongest in young adults. Small black marks on the pronotum.",
+  "lg": "dots",
+  "l": "Black or very dark, with rows of raised shiny black bumps. Younger ones show an olive-brown back between black ends. Feeds in groups. The last instar may have an orange stripe low on the side [biol].",
+  "e": "same",
+  "h": "A pest of E. nitens plantations in Tasmania. Mainland adults tend to golden-brown, Tasmanian ones to grey-green or red-brown, and a black form occurs in both [tas].",
+  "ap": [
+   {
+    "i": "43092771",
+    "w": "Martin Lagerwey",
+    "c": "CC-BY-NC-SA",
+    "o": "07d10eb9-da44-450c-bfe5-8144656927ca",
+    "d": "2018-01-20",
+    "f": "095"
+   },
+   {
+    "i": "476608419",
+    "w": "Gunter Maywald",
+    "c": "CC-BY-NC",
+    "o": "fe6789ba-f11c-4c61-8171-05963a5aadc8",
+    "d": "2025-02-11",
+    "f": "164"
+   },
+   {
+    "i": "464569076",
+    "w": "paulsuth",
+    "c": "CC-BY-NC",
+    "o": "b4ae99a3-bd13-4152-b874-64eadf7daa06",
+    "d": "2025-01-12",
+    "f": "158"
+   }
+  ],
+  "lp": [
+   {
+    "i": "43092774",
+    "w": "Martin Lagerwey",
+    "c": "CC-BY-NC-SA",
+    "o": "07d10eb9-da44-450c-bfe5-8144656927ca",
+    "d": "2018-01-20",
+    "f": "096"
+   },
+   {
+    "i": "249147203",
+    "w": "Jenny West",
+    "c": "CC-BY-NC",
+    "o": "72889dc4-fe57-42f8-8b9d-55e0de39fe73",
+    "d": "2022-12-24",
+    "f": "031"
+   },
+   {
+    "i": "344226313",
+    "w": "Carol Page",
+    "c": "CC-BY-NC",
+    "o": "6ce2acc1-8ae2-4f21-a6b6-40a934c8e083",
+    "d": "2023-12-21",
+    "f": "064"
+   }
+  ],
+  "r": 249,
+  "t": 64,
+  "b": 1
+ },
+ {
+  "n": "amoena",
+  "g": "soft",
+  "a": "Red wing covers peppered with fine pale dots, with a yellowish margin.",
+  "lg": "",
+  "l": "",
+  "e": "",
+  "h": "",
+  "ap": [
+   {
+    "i": "424965401",
+    "w": "Gunter Maywald",
+    "c": "CC-BY-NC",
+    "o": "c3c0b374-c17f-4606-a6cb-00f86db4853b",
+    "d": "2003-11-08",
+    "f": "073"
+   },
+   {
+    "i": "572663347",
+    "w": "Andrew Allen",
+    "c": "CC-BY",
+    "o": "bfc0ba68-3263-46b7-95ef-30a018fec686",
+    "d": "2025-09-27",
+    "f": "182"
+   }
+  ],
+  "lp": [],
+  "r": 7,
+  "t": 0
+ },
+ {
+  "n": "angustipes",
+  "g": "black",
+  "a": "Plain glossy black, long oval.",
+  "lg": "plain",
+  "l": "Only hatchlings seen: dark red-brown, shiny, clustered beside the egg batch. Older larvae not found.",
+  "e": "same",
+  "h": "",
+  "ap": [
+   {
+    "i": "43093427",
+    "w": "Martin Lagerwey",
+    "c": "CC-BY-NC-SA",
+    "o": "f3f05605-c244-4a7e-bda8-d2613ae968b4",
+    "d": "2017-11-16",
+    "f": "100"
+   },
+   {
+    "i": "43093090",
+    "w": "Martin Lagerwey",
+    "c": "CC-BY-NC-SA",
+    "o": "de7b8404-321e-4e1f-a76a-0b9e66f76d4e",
+    "d": "2017-12-21",
+    "f": "098"
+   }
+  ],
+  "lp": [
+   {
+    "i": "43095031",
+    "w": "Martin Lagerwey",
+    "c": "CC-BY-NC-SA",
+    "o": "6e3ad639-2518-4c86-87e7-c9e6aa42f43a",
+    "d": "2016-12-05",
+    "f": "118"
+   }
+  ],
+  "r": 12,
+  "t": 4
+ },
+ {
+  "n": "annularis",
+  "g": "jewel",
+  "a": "Red and dark blue mosaic with yellow patches and a clear yellow-green rim. Very close to gloriosa and nobilitata.",
+  "lg": "",
+  "l": "",
+  "e": "",
+  "h": "",
+  "ap": [
+   {
+    "i": "322736528",
+    "w": "Matt Tudor",
+    "c": "CC-BY-NC",
+    "o": "3287a0b8-4e23-4c42-aabd-31c5703f0859",
+    "d": "2023-09-16",
+    "f": "054"
+   },
+   {
+    "i": "43099764",
+    "w": "Martin Lagerwey",
+    "c": "CC-BY-NC-SA",
+    "o": "08ef9822-9b16-4395-86b6-ae9e3c1ecae4",
+    "d": "2015-11-03",
+    "f": "136"
+   },
+   {
+    "i": "43096292",
+    "w": "Martin Lagerwey",
+    "c": "CC-BY-NC-SA",
+    "o": "6f1d52d4-1aa4-4bf5-8654-4d8851baf57b",
+    "d": "2016-08-29",
+    "f": "122"
+   }
+  ],
+  "lp": [],
+  "r": 26,
+  "t": 5,
+  "k": [
+   146951224,
+   1
+  ]
+ },
+ {
+  "n": "anomala",
+  "g": "dots",
+  "a": "Black to dark brown with short cream dashes scattered over the wing covers.",
+  "lg": "plump",
+  "l": "Wine-red and wrinkled at the rear, yellow-brown behind the thorax, with a black head and collar.",
+  "e": "id",
+  "h": "",
+  "ap": [
+   {
+    "i": "573980342",
+    "w": "Lachlan Copeland",
+    "c": "CC-BY-SA",
+    "o": "9183c7e9-842f-4422-924b-ddb939415bf6",
+    "d": "2025-09-28",
+    "f": "183"
+   },
+   {
+    "i": "255019613",
+    "w": "Gunter Maywald",
+    "c": "CC-BY-NC",
+    "o": "7389af50-e006-4afe-b2a1-16778a024904",
+    "d": "2021-03-02",
+    "f": "039"
+   }
+  ],
+  "lp": [
+   {
+    "i": "255310007",
+    "w": "Gunter Maywald",
+    "c": "CC-BY-NC",
+    "o": "933efe79-260e-459d-a8ab-64ad2bad8c0b",
+    "d": "2021-02-07",
+    "f": "040"
+   },
+   {
+    "i": "255310010",
+    "w": "Gunter Maywald",
+    "c": "CC-BY-NC",
+    "o": "933efe79-260e-459d-a8ab-64ad2bad8c0b",
+    "d": "2021-02-07",
+    "f": "041"
+   }
+  ],
+  "r": 37,
+  "t": 2
+ },
+ {
+  "n": "atalanta",
+  "g": "soft",
+  "a": "Red, orange or tan with fine pale speckles, often with a dark blotch on each shoulder. Very variable.",
+  "lg": "",
+  "l": "",
+  "e": "",
+  "h": "",
+  "ap": [
+   {
+    "i": "43091848",
+    "w": "Martin Lagerwey",
+    "c": "CC-BY-NC-SA",
+    "o": "c13b605d-62cc-4050-b6ee-cbc796c2974a",
+    "d": "2018-10-28",
+    "f": "083"
+   },
+   {
+    "i": "43093555",
+    "w": "Martin Lagerwey",
+    "c": "CC-BY-NC-SA",
+    "o": "938d7be5-05a1-46dc-80d1-4615d6c47520",
+    "d": "2017-11-05",
+    "f": "101"
+   },
+   {
+    "i": "43094784",
+    "w": "Martin Lagerwey",
+    "c": "CC-BY-NC-SA",
+    "o": "11a56407-b263-4e61-b3eb-8d7a75c0ecf3",
+    "d": "2017-01-01",
+    "f": "114"
+   }
+  ],
+  "lp": [],
+  "r": 22,
+  "t": 6
+ },
+ {
+  "n": "basalis",
+  "g": "lines",
+  "a": "Fine green, gold and dark lines on the wing covers, set against a red-brown head and pronotum.",
+  "lg": "",
+  "l": "",
+  "e": "",
+  "h": "",
+  "ap": [
+   {
+    "i": "429138002",
+    "w": "Kurtise Templeton",
+    "c": "CC-BY-NC",
+    "o": "391f5bc2-f63a-4a7a-b316-969d4f688de2",
+    "d": "2024-09-09",
+    "f": "075"
+   },
+   {
+    "i": "254494631",
+    "w": "Gunter Maywald",
+    "c": "CC-BY-NC",
+    "o": "250ceec3-4fb5-47a8-b2d4-110eeb525590",
+    "d": "2006-12-07",
+    "f": "038"
+   },
+   {
+    "i": "248541070",
+    "w": "Gunter Maywald",
+    "c": "CC-BY-NC",
+    "o": "14c23491-0995-4b61-bd84-6b64aff8979c",
+    "d": "2005-02-08",
+    "f": "028"
+   }
+  ],
+  "lp": [],
+  "r": 34,
+  "t": 1
+ },
+ {
+  "n": "beata",
+  "g": "spots",
+  "a": "Black with large orange or yellow blotches. The head, the sides of the pronotum and a border round the wing covers are orange too; that border separates it from octosignata.",
+  "lg": "bristly",
+  "l": "Dark brown to orange-brown, covered in dark bumps that carry stiff hairs.",
+  "e": "same",
+  "h": "About 10 mm. Hosts include E. bridgesiana, E. camaldulensis, E. dunnii, E. grandis, E. moluccana and E. polyanthemos [bhost].",
+  "ap": [
+   {
+    "i": "43091136",
+    "w": "Martin Lagerwey",
+    "c": "CC-BY-NC-SA",
+    "o": "9f8cb62f-74f8-440a-a5f0-4f4937eb18d2",
+    "d": "2019-03-24",
+    "f": "076"
+   },
+   {
+    "i": "172151312",
+    "w": "John Bromilow",
+    "c": "CC-BY-NC",
+    "o": "a3e0a6d6-7fa6-4910-94a2-9ad37fb8a7b7",
+    "d": "2021-01-10",
+    "f": "011"
+   },
+   {
+    "i": "636260877",
+    "w": "Gunter Maywald",
+    "c": "CC-BY-NC",
+    "o": "2f8d22bb-af38-4f56-90a8-08d5579cb1c4",
+    "d": "2026-03-17",
+    "f": "194"
+   }
+  ],
+  "lp": [
+   {
+    "i": "43094132",
+    "w": "Martin Lagerwey",
+    "c": "CC-BY-NC-SA",
+    "o": "e01bc4c5-ca67-47ea-92d8-c3d1700a2a23",
+    "d": "2017-03-14",
+    "f": "108"
+   },
+   {
+    "i": "43095474",
+    "w": "Martin Lagerwey",
+    "c": "CC-BY-NC-SA",
+    "o": "bbf81f88-5766-4192-9d71-f9aa5effc37b",
+    "d": "2016-10-17",
+    "f": "121"
+   },
+   {
+    "i": "249621377",
+    "w": "Andrew Allen",
+    "c": "CC-BY",
+    "o": "3a609fc1-0444-4e35-9de1-d0fc9ddbb601",
+    "d": "2022-12-29",
+    "f": "032"
+   }
+  ],
+  "r": 311,
+  "t": 68,
+  "b": 1
+ },
+ {
+  "n": "bimaculata",
+  "g": "olive",
+  "a": "Pale green, straw or olive with fine lengthwise lines and two black marks on the pronotum. Turns red before winter, then fades back to pale green.",
+  "lg": "plump",
+  "l": "Olive-gold and glossy, with fine dark dots and a dark head and tail tip.",
+  "e": "same",
+  "h": "Tasmanian eucalyptus leaf beetle, mostly Tasmanian. Red colour before hibernation is documented [bim].",
+  "ap": [
+   {
+    "i": "701926511",
+    "w": "Keith Martin-Smith",
+    "c": "CC-BY-NC-SA",
+    "o": "28a05ed5-8225-4082-ae40-5ac36767079d",
+    "d": "2026-07-16",
+    "f": "197"
+   },
+   {
+    "i": "484406502",
+    "w": "Gunter Maywald",
+    "c": "CC-BY-NC",
+    "o": "855d3d5f-49fe-4698-84fa-b7cf50dbfb49",
+    "d": "2025-02-24",
+    "f": "172"
+   },
+   {
+    "i": "751193148",
+    "w": "Tom Hunt",
+    "c": "CC-BY-NC",
+    "o": "d6d8533f-c793-49aa-a206-b92f1aa305f9",
+    "d": "2026-10-16",
+    "f": "200"
+   },
+   {
+    "i": "598949343",
+    "w": "Hilda Jones",
+    "c": "CC-BY-NC",
+    "o": "8d5ab81c-2c1e-4baf-a566-3b0cf6420d4c",
+    "d": "2025-12-11",
+    "f": "189"
+   }
+  ],
+  "lp": [
+   {
+    "i": "43092442",
+    "w": "Martin Lagerwey",
+    "c": "CC-BY-NC-SA",
+    "o": "c43a2f0f-53fc-4da4-8dae-93d51abbe5d2",
+    "d": "2018-02-07",
+    "f": "091"
+   }
+  ],
+  "r": 242,
+  "t": 5,
+  "b": 1
+ },
+ {
+  "n": "brunnea",
+  "g": "red",
+  "a": "Plain glossy red-brown. Only two agreed records.",
+  "lg": "",
+  "l": "",
+  "e": "",
+  "h": "",
+  "ap": [
+   {
+    "i": "43094406",
+    "w": "Martin Lagerwey",
+    "c": "CC-BY-NC-SA",
+    "o": "953cedc3-0718-4110-87c3-cf6640ab33d0",
+    "d": "2017-01-29",
+    "f": "110"
+   }
+  ],
+  "lp": [],
+  "r": 2,
+  "t": 2
+ },
+ {
+  "n": "cernua",
+  "g": "dots",
+  "a": "Dark brown wing covers with rows of small cream flecks. Head and pronotum orange-brown with black dots.",
+  "lg": "",
+  "l": "",
+  "e": "",
+  "h": "",
+  "ap": [
+   {
+    "i": "444394730",
+    "w": "Gunter Maywald",
+    "c": "CC-BY-NC",
+    "o": "ffe4bd1a-4e25-4a2b-abc1-7312783ba499",
+    "d": "2024-10-07",
+    "f": "149"
+   },
+   {
+    "i": "329023616",
+    "w": "Ian McMaster",
+    "c": "CC-BY-NC",
+    "o": "c496d7b7-fbd6-4fbf-b5f9-849278282818",
+    "d": "2023-10-18",
+    "f": "055"
+   }
+  ],
+  "lp": [],
+  "r": 38,
+  "t": 0
+ },
+ {
+  "n": "cloelia",
+  "g": "speckled",
+  "a": "The most variable: gold, orange-brown or dark brown with fine pale speckles, or almost wholly black. The underside is black.",
+  "lg": "line",
+  "l": "Cream to yellow with a black head and black tail. Older larvae have a black line down the middle of the back. Feeds in tight groups.",
+  "e": "pub",
+  "h": "Adults 8 to 9 mm, larvae to 14 mm [nz]. Hosts include E. viminalis, E. bridgesiana, E. mannifera, E. melliodora, E. pauciflora, E. nitens and E. globulus [nzfoa]. Formerly called variicollis.",
+  "ap": [
+   {
+    "i": "465620450",
+    "w": "morpus",
+    "c": "CC-BY-NC",
+    "o": "7f9f4ae2-d68e-43ed-a4d3-8af69a238765",
+    "d": "2025-01-22",
+    "f": "159"
+   },
+   {
+    "i": "251812317",
+    "w": "Tony Eales",
+    "c": "CC-BY-SA",
+    "o": "37f00df5-c66e-41a2-9e1b-bf362494eec4",
+    "d": "2023-01-13",
+    "f": "033"
+   },
+   {
+    "i": "445886250",
+    "w": "gabrielle08",
+    "c": "CC-BY-NC",
+    "o": "c0e17022-d604-4da4-916f-90041f5714e4",
+    "d": "2024-10-27",
+    "f": "152"
+   },
+   {
+    "i": "241715669",
+    "w": "Gunter Maywald",
+    "c": "CC-BY-NC",
+    "o": "0caa10d0-d857-411e-ac43-70884e5e1785",
+    "d": "2022-11-05",
+    "f": "024"
+   },
+   {
+    "i": "488165804",
+    "w": "Harvey Perkins",
+    "c": "CC-BY-NC",
+    "o": "4010f56e-aa5d-47ad-86a9-db243b615e9f",
+    "d": "2025-04-19",
+    "f": "177"
+   }
+  ],
+  "lp": [
+   {
+    "i": "471664448",
+    "w": "zimhippo",
+    "c": "CC-BY-NC",
+    "o": "3183f9cd-637d-4893-8280-9e1487841319",
+    "d": "2025-02-22",
+    "f": "161"
+   },
+   {
+    "i": "596004760",
+    "w": "Philwarb",
+    "c": "CC-BY",
+    "o": "f4031782-859c-4ed1-a232-51c33713f297",
+    "d": "2025-11-07",
+    "f": "188"
+   }
+  ],
+  "r": 2163,
+  "t": 166,
+  "b": 1
+ },
+ {
+  "n": "complexa",
+  "g": "stripes",
+  "a": "Red-brown with broad dark streaks. The only photo is a pinned museum specimen, so live colour is unknown.",
+  "lg": "",
+  "l": "",
+  "e": "",
+  "h": "",
+  "ap": [
+   {
+    "i": "43125396",
+    "w": "Martin Lagerwey",
+    "c": "CC-BY-NC-SA",
+    "o": "941ceeea-cbe7-4be8-8fa1-a1fdea4ef80e",
+    "d": "1900-01-01",
+    "f": "147"
+   }
+  ],
+  "lp": [],
+  "r": 1,
+  "t": 0
+ },
+ {
+  "n": "crocata",
+  "g": "plain",
+  "a": "Unmarked and evenly pitted: tan, pinkish, grey or olive, with a thin pale rim. High domed.",
+  "lg": "green",
+  "l": "Long, blue-green and tapering to a point, with a cream line low on each side and a brown and white banded head and collar.",
+  "e": "id",
+  "h": "",
+  "ap": [
+   {
+    "i": "475986302",
+    "w": "Gunter Maywald",
+    "c": "CC-BY-NC",
+    "o": "8e1c675f-da57-403e-a770-970e83a10a32",
+    "d": "2025-02-08",
+    "f": "163"
+   },
+   {
+    "i": "444191376",
+    "w": "Wendy Clark",
+    "c": "CC-BY-NC",
+    "o": "044bd576-ba5c-43ed-bf69-c9cd8f2d8bb1",
+    "d": "2024-10-20",
+    "f": "148"
+   },
+   {
+    "i": "459619142",
+    "w": "sarraj",
+    "c": "CC-BY-NC",
+    "o": "cc0a73e6-4e7f-43e7-8bb6-daa959b3b29e",
+    "d": "2024-12-13",
+    "f": "157"
+   }
+  ],
+  "lp": [
+   {
+    "i": "253698062",
+    "w": "Paul George",
+    "c": "CC-BY-NC-SA",
+    "o": "c14b3fe2-a113-4011-a0ed-294c82fa797d",
+    "d": "2023-01-27",
+    "f": "036"
+   },
+   {
+    "i": "40309559",
+    "w": "Ken Walker",
+    "c": "CC-BY-NC-SA",
+    "o": "362cc490-d3d8-4f56-9e63-da04ec02e81f",
+    "d": "2016-03-11",
+    "f": "067"
+   }
+  ],
+  "r": 287,
+  "t": 4
+ },
+ {
+  "n": "debilis",
+  "g": "jewel",
+  "a": "Purple-blue and red with large yellow patches. Western Australian counterpart of nobilitata.",
+  "lg": "",
+  "l": "",
+  "e": "",
+  "h": "",
+  "ap": [
+   {
+    "i": "335393750",
+    "w": "Gunter Maywald",
+    "c": "CC-BY-NC",
+    "o": "6fee09bd-7c41-4559-893d-e6070c9403ad",
+    "d": "2023-09-30",
+    "f": "059"
+   },
+   {
+    "i": "472268594",
+    "w": "sarraj",
+    "c": "CC-BY-NC",
+    "o": "b6bdc54a-ca31-4350-a14f-c98a05ccdac4",
+    "d": "2024-12-21",
+    "f": "162"
+   }
+  ],
+  "lp": [],
+  "r": 26,
+  "t": 0
+ },
+ {
+  "n": "decolorata",
+  "g": "speckled",
+  "a": "Coppery to dark, with coarse pits giving a netted look and pale raised marks on the pronotum. Very close to cloelia and laesa.",
+  "lg": "plain",
+  "l": "Only hatchlings seen: small and dark brown, beside a row of pinkish-purple eggs. Older larvae not found.",
+  "e": "id",
+  "h": "A DNA study found a cluster near decolorata, separate from cloelia and agricola [toome].",
+  "ap": [
+   {
+    "i": "487718008",
+    "w": "Gunter Maywald",
+    "c": "CC-BY-NC",
+    "o": "65968bb1-4737-49ba-afe2-d8dd9e482252",
+    "d": "2025-03-01",
+    "f": "176"
+   },
+   {
+    "i": "477146037",
+    "w": "Gunter Maywald",
+    "c": "CC-BY-NC",
+    "o": "2af87462-6a73-46df-b0eb-d456c8794ffc",
+    "d": "2025-02-12",
+    "f": "166"
+   },
+   {
+    "i": "477891847",
+    "w": "Stephen Csurhes",
+    "c": "CC-BY-NC",
+    "o": "2a12a7ab-a0e7-4f13-a5b9-f5080e318fbc",
+    "d": "2025-03-19",
+    "f": "168"
+   }
+  ],
+  "lp": [
+   {
+    "i": "161845429",
+    "f": "203",
+    "w": "Lyn Craggs",
+    "c": "CC-BY-NC",
+    "o": "97326329",
+    "d": "2021-10-06",
+    "x": "cropped"
+   }
+  ],
+  "r": 154,
+  "t": 22,
+  "b": 1
+ },
+ {
+  "n": "delmastroi",
+  "g": "black",
+  "a": "Glossy black. Only one agreed record.",
+  "lg": "",
+  "l": "",
+  "e": "",
+  "h": "",
+  "ap": [
+   {
+    "i": "43093197",
+    "w": "Martin Lagerwey",
+    "c": "CC-BY-NC-SA",
+    "o": "a363099f-d53f-4c52-bf0e-80f0b95bac0d",
+    "d": "2017-12-08",
+    "f": "099"
+   }
+  ],
+  "lp": [],
+  "r": 1,
+  "t": 0
+ },
+ {
+  "n": "dulcior",
+  "g": "spots",
+  "a": "Black with small orange-red spots, often with a blue sheen.",
+  "lg": "",
+  "l": "",
+  "e": "",
+  "h": "",
+  "ap": [
+   {
+    "i": "43093878",
+    "w": "Martin Lagerwey",
+    "c": "CC-BY-NC-SA",
+    "o": "182ea578-ec5e-4c54-a3cc-be413de2bbe2",
+    "d": "2017-09-24",
+    "f": "104"
+   },
+   {
+    "i": "340423828",
+    "w": "Karlene Bain",
+    "c": "CC-BY-NC",
+    "o": "c5996ff6-c78a-4b8d-bd46-868508cd652c",
+    "d": "2023-11-16",
+    "f": "060"
+   }
+  ],
+  "lp": [],
+  "r": 10,
+  "t": 0
+ },
+ {
+  "n": "elliptica",
+  "g": "red",
+  "a": "Glossy orange-brown, faintly lined.",
+  "lg": "",
+  "l": "",
+  "e": "",
+  "h": "",
+  "ap": [
+   {
+    "i": "43093866",
+    "w": "Martin Lagerwey",
+    "c": "CC-BY-NC-SA",
+    "o": "6c881f70-47d4-40f9-b3ab-0584dbe096f1",
+    "d": "2017-09-19",
+    "f": "103"
+   },
+   {
+    "i": "20433960",
+    "w": "Felix Fleck",
+    "c": "CC-BY-NC",
+    "o": "2497fec6-9ec0-4f96-9cdb-010d9312c7b6",
+    "d": "2008-01-12",
+    "f": "018"
+   }
+  ],
+  "lp": [],
+  "r": 7,
+  "t": 0
+ },
+ {
+  "n": "erudita",
+  "g": "stripes",
+  "a": "Glossy black with broad curved red bands. Red can shrink until the beetle looks almost black.",
+  "lg": "",
+  "l": "",
+  "e": "",
+  "h": "",
+  "ap": [
+   {
+    "i": "43094848",
+    "w": "Martin Lagerwey",
+    "c": "CC-BY-NC-SA",
+    "o": "b3d1c714-abc4-4355-8734-641cf27e50fa",
+    "d": "2016-12-27",
+    "f": "115"
+   },
+   {
+    "i": "43091660",
+    "w": "Martin Lagerwey",
+    "c": "CC-BY-NC-SA",
+    "o": "5a731b03-fcc2-4873-b29c-3d35b058a39f",
+    "d": "2018-12-12",
+    "f": "080"
+   },
+   {
+    "i": "43091182",
+    "w": "Martin Lagerwey",
+    "c": "CC-BY-NC-SA",
+    "o": "15f21c81-cf1a-47b4-a2de-4402812c6af5",
+    "d": "2019-03-24",
+    "f": "077"
+   }
+  ],
+  "lp": [],
+  "r": 62,
+  "t": 4
+ },
+ {
+  "n": "fastidiosa",
+  "g": "soft",
+  "a": "Yellow-green to gold with a red or pink net over the wing covers.",
+  "lg": "dots",
+  "l": "Yellow-green to ochre with many rows of small black dots and a black head, collar and tail. Feeds in groups.",
+  "e": "same",
+  "h": "",
+  "ap": [
+   {
+    "i": "447183292",
+    "w": "gabrielle08",
+    "c": "CC-BY-NC",
+    "o": "ec2d393d-8462-46c0-a1d0-74a61f08e53d",
+    "d": "2024-11-02",
+    "f": "153"
+   },
+   {
+    "i": "43092246",
+    "w": "Martin Lagerwey",
+    "c": "CC-BY-NC-SA",
+    "o": "be3f54ab-94e0-49b5-9e59-1e2bd9424b09",
+    "d": "2018-03-13",
+    "f": "089"
+   },
+   {
+    "i": "593899471",
+    "w": "peterjarman",
+    "c": "CC-BY-NC",
+    "o": "7fcd37b8-32c0-42e7-8101-3860bac6f0c4",
+    "d": "2025-11-23",
+    "f": "187"
+   }
+  ],
+  "lp": [
+   {
+    "i": "330719251",
+    "w": "David Akers",
+    "c": "CC-BY-NC",
+    "o": "a560aee5-ba19-4de9-84f4-c78aad0896f1",
+    "d": "2015-11-08",
+    "f": "057"
+   },
+   {
+    "i": "330718607",
+    "w": "David Akers",
+    "c": "CC-BY-NC",
+    "o": "600f8479-16cf-4b24-97ab-dae0ca7c451c",
+    "d": "2015-10-29",
+    "f": "056"
+   },
+   {
+    "i": "43094918",
+    "w": "Martin Lagerwey",
+    "c": "CC-BY-NC-SA",
+    "o": "ea67973d-6dcb-4be7-a0c0-cfbd5c1bb3df",
+    "d": "2016-12-19",
+    "f": "117"
+   }
+  ],
+  "r": 190,
+  "t": 58
+ },
+ {
+  "n": "fontaniva",
+  "g": "spots",
+  "a": "Black with bold orange or red spots, or plain black. Pairs can include one of each.",
+  "lg": "",
+  "l": "",
+  "e": "",
+  "h": "",
+  "ap": [
+   {
+    "i": "256670342",
+    "w": "Gunter Maywald",
+    "c": "CC-BY-NC",
+    "o": "a648a629-81eb-4fd3-8bd9-5873967a2f08",
+    "d": "2018-12-04",
+    "f": "044"
+   },
+   {
+    "i": "256671126",
+    "w": "Gunter Maywald",
+    "c": "CC-BY-NC",
+    "o": "8db7499c-a3ac-4d9b-8175-fe7d3161d897",
+    "d": "2003-12-28",
+    "f": "045"
+   }
+  ],
+  "lp": [],
+  "r": 5,
+  "t": 0
+ },
+ {
+  "n": "fulvoguttata",
+  "g": "dots",
+  "a": "Dark brown, densely covered with orange-tan spots that can join into lines.",
+  "lg": "",
+  "l": "",
+  "e": "",
+  "h": "",
+  "ap": [
+   {
+    "i": "256822242",
+    "w": "Gunter Maywald",
+    "c": "CC-BY-NC",
+    "o": "7c327daa-6886-4790-bb76-355299281b72",
+    "d": "2017-12-15",
+    "f": "046"
+   },
+   {
+    "i": "619658133",
+    "w": "Gunter Maywald",
+    "c": "CC-BY-NC",
+    "o": "15d2aba8-b9a0-4ffe-88d1-e3071b7fe5f4",
+    "d": "2026-02-17",
+    "f": "191"
+   }
+  ],
+  "lp": [],
+  "r": 23,
+  "t": 2
+ },
+ {
+  "n": "galatea",
+  "g": "soft",
+  "a": "Gold-brown with cream and dark dashes.",
+  "lg": "",
+  "l": "",
+  "e": "",
+  "h": "",
+  "ap": [
+   {
+    "i": "335076443",
+    "w": "Gunter Maywald",
+    "c": "CC-BY-NC",
+    "o": "e86f5dc2-5b19-4baf-83af-77655fd945bf",
+    "d": "2023-09-29",
+    "f": "058"
+   },
+   {
+    "i": "43093891",
+    "w": "Martin Lagerwey",
+    "c": "CC-BY-NC-SA",
+    "o": "52735c65-68ee-4c99-9e0a-6cbfb8c60ce3",
+    "d": "2017-09-18",
+    "f": "105"
+   }
+  ],
+  "lp": [],
+  "r": 6,
+  "t": 0
+ },
+ {
+  "n": "gemina",
+  "g": "stripes",
+  "a": "Dark red with fine darker lines. Only two agreed records.",
+  "lg": "",
+  "l": "",
+  "e": "",
+  "h": "",
+  "ap": [
+   {
+    "i": "43094297",
+    "w": "Martin Lagerwey",
+    "c": "CC-BY-NC-SA",
+    "o": "9dcab2b1-bf62-4e17-baa1-d4808879471d",
+    "d": "2017-02-14",
+    "f": "109"
+   }
+  ],
+  "lp": [],
+  "r": 2,
+  "t": 0
+ },
+ {
+  "n": "giachinoi",
+  "g": "black",
+  "a": "Glossy black, narrow. Only two agreed records.",
+  "lg": "",
+  "l": "",
+  "e": "",
+  "h": "",
+  "ap": [
+   {
+    "i": "257037773",
+    "w": "Gunter Maywald",
+    "c": "CC-BY-NC",
+    "o": "24a78279-46a5-4c72-847d-7cb4c94982a8",
+    "d": "2018-02-01",
+    "f": "048"
+   }
+  ],
+  "lp": [],
+  "r": 2,
+  "t": 0
+ },
+ {
+  "n": "gloriosa",
+  "g": "jewel",
+  "a": "Red and dark blue mosaic with yellow patches and a yellow margin. Needs genitalia or DNA to separate safely from nobilitata and annularis.",
+  "lg": "",
+  "l": "",
+  "e": "",
+  "h": "",
+  "ap": [
+   {
+    "i": "486069118",
+    "w": "Gunter Maywald",
+    "c": "CC-BY-NC",
+    "o": "c35d544a-9263-4723-a276-ce1a4efd78cb",
+    "d": "2025-02-28",
+    "f": "175"
+   },
+   {
+    "i": "184249418",
+    "w": "Paula Boer",
+    "c": "CC-BY-NC",
+    "o": "a891296d-b864-47ed-97d8-c2f78436b6a6",
+    "d": "2022-03-23",
+    "f": "016"
+   },
+   {
+    "i": "43095366",
+    "w": "Martin Lagerwey",
+    "c": "CC-BY-NC-SA",
+    "o": "030a2a90-e267-4bcb-a544-8931704ffa8d",
+    "d": "2016-10-27",
+    "f": "120"
+   }
+  ],
+  "lp": [],
+  "r": 94,
+  "t": 18
+ },
+ {
+  "n": "hectica",
+  "g": "soft",
+  "a": "Metallic lime green, yellow, orange or red, with a dark line down the join of the wing covers.",
+  "lg": "slender",
+  "l": "Long, narrow and tapering. Yellowish at the front, red-brown to dark brown behind, with fine dark dots and a dark head.",
+  "e": "same",
+  "h": "",
+  "ap": [
+   {
+    "i": "662538904",
+    "w": "John Bromilow",
+    "c": "CC-BY-NC",
+    "o": "d92cf5e4-3085-41b9-b7c0-9a16f3cbc7ce",
+    "d": "2026-01-30",
+    "f": "195"
+   },
+   {
+    "i": "476909639",
+    "w": "Gunter Maywald",
+    "c": "CC-BY-NC",
+    "o": "b3eb13aa-9f4a-4779-b24d-38b549174b12",
+    "d": "2025-02-11",
+    "f": "165"
+   },
+   {
+    "i": "43091855",
+    "w": "Martin Lagerwey",
+    "c": "CC-BY-NC-SA",
+    "o": "bb704e1d-b0f2-4264-afff-be894d2a30ee",
+    "d": "2018-10-28",
+    "f": "084"
+   }
+  ],
+  "lp": [
+   {
+    "i": "28649939",
+    "w": "corunastylis",
+    "c": "CC0",
+    "o": "9d8ce520-3a5c-40fc-b195-de1271b61539",
+    "d": "2018-11-25",
+    "f": "052"
+   },
+   {
+    "i": "43094126",
+    "w": "Martin Lagerwey",
+    "c": "CC-BY-NC-SA",
+    "o": "79cd3710-0aa6-4a7a-afaa-0b3a58a50870",
+    "d": "2017-03-14",
+    "f": "107"
+   },
+   {
+    "i": "263623445",
+    "w": "Reiner Richter",
+    "c": "CC-BY-NC-SA",
+    "o": "f05b5a20-c149-43df-8626-e7853d8e71f3",
+    "d": "2023-02-22",
+    "f": "050"
+   }
+  ],
+  "r": 146,
+  "t": 48
+ },
+ {
+  "n": "insignita",
+  "g": "lines",
+  "a": "Cream and black or brown stripes, bold and wide, on a brown head and pronotum with black dots.",
+  "lg": "",
+  "l": "",
+  "e": "",
+  "h": "",
+  "ap": [
+   {
+    "i": "185483671",
+    "w": "insectid",
+    "c": "CC-BY-NC",
+    "o": "67f77c27-f9e4-489b-b5d5-1c80b475f2c1",
+    "d": "2022-03-02",
+    "f": "017"
+   },
+   {
+    "i": "43092598",
+    "w": "Martin Lagerwey",
+    "c": "CC-BY-NC-SA",
+    "o": "34554588-91b0-4d2d-b03b-cc161c7ae38a",
+    "d": "2018-01-20",
+    "f": "093"
+   }
+  ],
+  "lp": [],
+  "r": 39,
+  "t": 7
+ },
+ {
+  "n": "inspersa",
+  "g": "pinpoint",
+  "a": "Yellow to tan with small, evenly scattered black dots.",
+  "lg": "dots",
+  "l": "Bright yellow with rows of small black dots, two black patches behind the head and a black tail.",
+  "e": "same",
+  "h": "",
+  "ap": [
+   {
+    "i": "245013044",
+    "w": "anthonypaul",
+    "c": "CC-BY-NC",
+    "o": "500e0743-41a5-4864-84d2-718a537bfeae",
+    "d": "2022-11-24",
+    "f": "026"
+   },
+   {
+    "i": "43105661",
+    "w": "Martin Lagerwey",
+    "c": "CC-BY-NC-SA",
+    "o": "d20d705a-4b9c-41c7-93ea-7e61ea05a4ee",
+    "d": "2015-01-16",
+    "f": "143"
+   }
+  ],
+  "lp": [
+   {
+    "i": "43099922",
+    "w": "Martin Lagerwey",
+    "c": "CC-BY-NC-SA",
+    "o": "c5e750ca-2822-472b-a7e8-a1d2966d4013",
+    "d": "2015-10-27",
+    "f": "138"
+   },
+   {
+    "i": "43099921",
+    "w": "Martin Lagerwey",
+    "c": "CC-BY-NC-SA",
+    "o": "c5e750ca-2822-472b-a7e8-a1d2966d4013",
+    "d": "2015-10-27",
+    "f": "137"
+   }
+  ],
+  "r": 12,
+  "t": 3
+ },
+ {
+  "n": "intacta",
+  "g": "lines",
+  "a": "Tan or brown with many fine dark lines, and a set of black dots on the pronotum.",
+  "lg": "plump",
+  "l": "Yellow and red-brown, wrinkled, with a dark head and a dark collar that has a pale line across it.",
+  "e": "same",
+  "h": "",
+  "ap": [
+   {
+    "i": "121969529",
+    "w": "Cathy Powers",
+    "c": "CC-BY-NC",
+    "o": "39c8038d-d56d-43d0-8232-116d3e4e96be",
+    "d": "2021-04-14",
+    "f": "004"
+   },
+   {
+    "i": "43092230",
+    "w": "Martin Lagerwey",
+    "c": "CC-BY-NC-SA",
+    "o": "23eb694e-90c9-4f75-b3d2-1089d9158d5c",
+    "d": "2018-03-13",
+    "f": "088"
+   }
+  ],
+  "lp": [
+   {
+    "i": "43097550",
+    "w": "Martin Lagerwey",
+    "c": "CC-BY-NC-SA",
+    "o": "619161d5-e935-488e-b678-d21a8407fa64",
+    "d": "2016-02-06",
+    "f": "127"
+   },
+   {
+    "i": "43097548",
+    "w": "Martin Lagerwey",
+    "c": "CC-BY-NC-SA",
+    "o": "619161d5-e935-488e-b678-d21a8407fa64",
+    "d": "2016-02-06",
+    "f": "126"
+   }
+  ],
+  "r": 194,
+  "t": 17
+ },
+ {
+  "n": "interlita",
+  "g": "lines",
+  "a": "Orange-tan with dark lines and a few short, thicker black dashes.",
+  "lg": "",
+  "l": "",
+  "e": "",
+  "h": "",
+  "ap": [
+   {
+    "i": "585501097",
+    "w": "Gunter Maywald",
+    "c": "CC-BY-NC",
+    "o": "f669223b-171e-481f-ac54-5fd498711b3b",
+    "d": "2025-09-29",
+    "f": "184"
+   },
+   {
+    "i": "43091687",
+    "w": "Martin Lagerwey",
+    "c": "CC-BY-NC-SA",
+    "o": "1c92889b-9491-4148-822f-6e71bcfba6df",
+    "d": "2018-12-11",
+    "f": "081"
+   }
+  ],
+  "lp": [],
+  "r": 14,
+  "t": 0
+ },
+ {
+  "n": "interstitialis",
+  "g": "soft",
+  "a": "Yellow wing covers with red-brown front and blotches. Only two agreed records.",
+  "lg": "",
+  "l": "",
+  "e": "",
+  "h": "",
+  "ap": [
+   {
+    "i": "254402155",
+    "w": "Gunter Maywald",
+    "c": "CC-BY-NC",
+    "o": "0a8fc618-bab7-46a8-9d94-cd782115a3c2",
+    "d": "2004-12-15",
+    "f": "037"
+   }
+  ],
+  "lp": [],
+  "r": 2,
+  "t": 2
+ },
+ {
+  "n": "intertincta",
+  "g": "soft",
+  "a": "Dark and cream marbled, on fine-leaved shrubs. Western Australia.",
+  "lg": "",
+  "l": "",
+  "e": "",
+  "h": "",
+  "ap": [
+   {
+    "i": "108377364",
+    "w": "Cheryl Macaulay",
+    "c": "CC-BY-NC",
+    "o": "d52e167f-939c-4ac2-92da-6c530a680546",
+    "d": "2020-12-25",
+    "f": "001"
+   },
+   {
+    "i": "52222767",
+    "w": "Cheryl Macaulay",
+    "c": "CC-BY-NC",
+    "o": "78b07147-ce35-4c15-ae84-58a55aa7cbdc",
+    "d": "2019-09-23",
+    "f": "180"
+   }
+  ],
+  "lp": [],
+  "r": 3,
+  "t": 0,
+  "k": [
+   35702071,
+   0
+  ]
+ },
+ {
+  "n": "io",
+  "g": "lines",
+  "a": "Strong black and cream stripes. Close to insignita. Only two agreed records.",
+  "lg": "",
+  "l": "",
+  "e": "",
+  "h": "",
+  "ap": [
+   {
+    "i": "43125318",
+    "w": "Martin Lagerwey",
+    "c": "CC-BY-NC-SA",
+    "o": "387764ca-fb3d-4f86-bdc4-d09eec83e087",
+    "d": "2018-01-18",
+    "f": "146"
+   }
+  ],
+  "lp": [],
+  "r": 2,
+  "t": 0
+ },
+ {
+  "n": "irina",
+  "g": "black",
+  "a": "Black to dark green-black with clear pitted rows.",
+  "lg": "plump",
+  "l": "Wine red all over, wrinkled, with a black head.",
+  "e": "same",
+  "h": "",
+  "ap": [
+   {
+    "i": "454513019",
+    "w": "Gunter Maywald",
+    "c": "CC-BY-NC",
+    "o": "4911b93e-32f2-44d3-ad9a-c2c371856f3e",
+    "d": "2024-11-20",
+    "f": "155"
+   },
+   {
+    "i": "43093961",
+    "w": "Martin Lagerwey",
+    "c": "CC-BY-NC-SA",
+    "o": "5bf06874-d31d-41f5-86ba-d123b4107b63",
+    "d": "2017-08-28",
+    "f": "106"
+   }
+  ],
+  "lp": [
+   {
+    "i": "43096452",
+    "w": "Martin Lagerwey",
+    "c": "CC-BY-NC-SA",
+    "o": "103f8376-5354-4e4a-a13f-38b4b1bc5ac0",
+    "d": "2016-07-08",
+    "f": "123"
+   }
+  ],
+  "r": 18,
+  "t": 0
+ },
+ {
+  "n": "laesa",
+  "g": "speckled",
+  "a": "Grey, tan or red with dense pits and pale raised streaks on the pronotum. Close to decolorata.",
+  "lg": "green",
+  "l": "Yellow-green, smooth and plain, with a pale tan head and tiny dark dots at the front.",
+  "e": "id",
+  "h": "",
+  "ap": [
+   {
+    "i": "570463657",
+    "w": "Paul George",
+    "c": "CC-BY-NC-SA",
+    "o": "1e77c1d6-5315-448b-926d-1b3daef81d8a",
+    "d": "2025-09-20",
+    "f": "181"
+   },
+   {
+    "i": "115403491",
+    "w": "Ron Greer",
+    "c": "CC-BY-NC",
+    "o": "469d8b81-013c-4ca2-8964-d8ffe072d024",
+    "d": "2021-02-03",
+    "f": "002"
+   },
+   {
+    "i": "364404519",
+    "w": "Jeff Triplett",
+    "c": "CC-BY-NC",
+    "o": "c2f74887-da1b-4d2d-8b54-9126a454c6cf",
+    "d": "2024-04-02",
+    "f": "065"
+   }
+  ],
+  "lp": [
+   {
+    "i": "103319017",
+    "w": "Ron Greer",
+    "c": "CC-BY-NC",
+    "o": "3f8910e5-c923-4db3-9a9c-5d7cc3fc1a82",
+    "d": "2020-11-06",
+    "f": "000"
+   }
+  ],
+  "r": 52,
+  "t": 3
+ },
+ {
+  "n": "lignea",
+  "g": "lines",
+  "a": "Cream, orange or red with black stripes. Stripe strength varies a lot.",
+  "lg": "",
+  "l": "",
+  "e": "",
+  "h": "",
+  "ap": [
+   {
+    "i": "256317442",
+    "w": "Reiner Richter",
+    "c": "CC-BY-NC-SA",
+    "o": "e41673cd-5e68-4c9e-a853-7b5547c4292f",
+    "d": "2023-02-06",
+    "f": "042"
+   },
+   {
+    "i": "245782010",
+    "w": "Gunter Maywald",
+    "c": "CC-BY-NC",
+    "o": "66a5f253-4e1d-4401-8946-6b257a9c1062",
+    "d": "2009-01-02",
+    "f": "027"
+   },
+   {
+    "i": "40596572",
+    "w": "Carol Page",
+    "c": "CC-BY-NC-SA",
+    "o": "ae974b38-ed11-4833-98d8-c6f8a59db921",
+    "d": "2015-12-28",
+    "f": "069"
+   }
+  ],
+  "lp": [],
+  "r": 50,
+  "t": 12,
+  "b": 1
+ },
+ {
+  "n": "lineata",
+  "g": "stripes",
+  "a": "Black or dark brown with a few thin yellow lines and short yellow dashes near the front.",
+  "lg": "",
+  "l": "",
+  "e": "",
+  "h": "",
+  "ap": [
+   {
+    "i": "43107284",
+    "w": "Martin Lagerwey",
+    "c": "CC-BY-NC-SA",
+    "o": "ced35b41-8ee1-4e9b-9e91-574c367cde16",
+    "d": "2014-11-02",
+    "f": "144"
+   },
+   {
+    "i": "619664324",
+    "w": "Gunter Maywald",
+    "c": "CC-BY-NC",
+    "o": "1268f545-cfed-46c3-996a-3691676f6d9b",
+    "d": "2026-02-17",
+    "f": "192"
+   }
+  ],
+  "lp": [],
+  "r": 83,
+  "t": 4
+ },
+ {
+  "n": "liturata",
+  "g": "red",
+  "a": "Glossy red-brown with a large dark patch on each wing cover. The patch can fade away.",
+  "lg": "",
+  "l": "",
+  "e": "",
+  "h": "",
+  "ap": [
+   {
+    "i": "455745090",
+    "w": "Gunter Maywald",
+    "c": "CC-BY-NC",
+    "o": "3c5e649a-1058-469a-a5c8-6497576ea887",
+    "d": "2024-11-24",
+    "f": "156"
+   },
+   {
+    "i": "588304509",
+    "w": "Gunter Maywald",
+    "c": "CC-BY-NC",
+    "o": "2e560230-5540-4ecb-926e-00072ed25cf3",
+    "d": "2025-10-11",
+    "f": "185"
+   },
+   {
+    "i": "43094677",
+    "w": "Martin Lagerwey",
+    "c": "CC-BY-NC-SA",
+    "o": "8cdec0a9-1d07-48b1-bde7-133760c1db3b",
+    "d": "2017-01-03",
+    "f": "112"
+   }
+  ],
+  "lp": [],
+  "r": 150,
+  "t": 21
+ },
+ {
+  "n": "madida",
+  "g": "pinpoint",
+  "a": "Yellow with small black dots. Very like inspersa; the two could not be separated from photos alone.",
+  "lg": "",
+  "l": "",
+  "e": "",
+  "h": "",
+  "ap": [
+   {
+    "i": "248934988",
+    "w": "Gunter Maywald",
+    "c": "CC-BY-NC",
+    "o": "bacb2cf7-0289-488b-9a07-1bacafb8bd2f",
+    "d": "2017-01-11",
+    "f": "030"
+   },
+   {
+    "i": "43098207",
+    "w": "Martin Lagerwey",
+    "c": "CC-BY-NC-SA",
+    "o": "1bbd4cb4-63d2-4f02-9ef9-d0bce0c314e1",
+    "d": "2016-01-17",
+    "f": "130"
+   }
+  ],
+  "lp": [],
+  "r": 5,
+  "t": 0
+ },
+ {
+  "n": "m-fuscum",
+  "g": "speckled",
+  "a": "Grey-pink to red-brown, mottled, with a dark M-like mark on the pronotum. Often on blue-grey juvenile leaves.",
+  "lg": "green",
+  "l": "Plain grey-green, plump, tapering behind, with a black head.",
+  "e": "pub",
+  "h": "Hosts include E. globulus and E. pulverulenta [ucr]. Established in California [ipm].",
+  "ap": [
+   {
+    "i": "236460415",
+    "w": "Hauke Koch",
+    "c": "CC-BY-NC",
+    "o": "b5f9615b-ae51-4872-9168-3b8aa29cd042",
+    "d": "2022-10-11",
+    "f": "020"
+   },
+   {
+    "i": "592112289",
+    "w": "jnrclawrie",
+    "c": "CC-BY-NC",
+    "o": "ac283b83-f5ab-4e8c-8f3d-1e7eb1d4001a",
+    "d": "2025-11-17",
+    "f": "186"
+   }
+  ],
+  "lp": [
+   {
+    "i": "256331432",
+    "w": "Reiner Richter",
+    "c": "CC-BY-NC-SA",
+    "o": "c846af20-b2da-4d6a-bc21-bb1787567a65",
+    "d": "2023-02-06",
+    "f": "043"
+   },
+   {
+    "i": "761683823",
+    "w": "Jonathon Wallach",
+    "c": "CC-BY-NC",
+    "o": "9eb2ef15-d955-4ac2-b476-8ad6e1b90e41",
+    "d": "2026-11-08",
+    "f": "201"
+   }
+  ],
+  "r": 986,
+  "t": 84,
+  "b": 1
+ },
+ {
+  "n": "minerva",
+  "g": "speckled",
+  "a": "Pale tan with fine speckles and an angular dark pattern at the front.",
+  "lg": "",
+  "l": "",
+  "e": "",
+  "h": "",
+  "ap": [
+   {
+    "i": "40689249",
+    "w": "Laurence Sanders",
+    "c": "CC-BY-NC-SA",
+    "o": "74dc6860-11e5-47c5-9935-89beeeaf3ccb",
+    "d": "2018-07-21",
+    "f": "070"
+   },
+   {
+    "i": "40406213",
+    "w": "simono",
+    "c": "CC-BY-NC",
+    "o": "aab3a646-51cd-43ed-8bdf-bcda39366a3b",
+    "d": "2018-01-27",
+    "f": "068"
+   }
+  ],
+  "lp": [],
+  "r": 8,
+  "t": 0
+ },
+ {
+  "n": "morio",
+  "g": "black",
+  "a": "Plain glossy black, large and domed. Often on trunks.",
+  "lg": "bristly",
+  "l": "On bark. Young ones are black with long stiff hairs and sit in clusters. Older ones are yellow-green and brown with dark bristly bumps.",
+  "e": "same",
+  "h": "",
+  "ap": [
+   {
+    "i": "3122901",
+    "w": "Scott Gilmore",
+    "c": "CC-BY-NC",
+    "o": "c75b41bb-5243-4f7f-9904-a1b3a2e248c2",
+    "d": "2016-02-19",
+    "f": "053"
+   },
+   {
+    "i": "43102164",
+    "w": "Martin Lagerwey",
+    "c": "CC-BY-NC-SA",
+    "o": "1cf3d25a-3a87-4f3c-abb2-40ba2ad3cb1d",
+    "d": "2015-08-23",
+    "f": "139"
+   }
+  ],
+  "lp": [
+   {
+    "i": "43091897",
+    "w": "Martin Lagerwey",
+    "c": "CC-BY-NC-SA",
+    "o": "805a8e54-0468-47d2-b898-04326d305b2d",
+    "d": "2018-11-04",
+    "f": "086"
+   },
+   {
+    "i": "62218194",
+    "w": "tony_d",
+    "c": "CC-BY-NC",
+    "o": "209574f1-7b16-4514-a561-cc6797671af4",
+    "d": "2015-09-30",
+    "f": "193"
+   }
+  ],
+  "r": 75,
+  "t": 1
+ },
+ {
+  "n": "nigerrima",
+  "g": "stripes",
+  "a": "Highly variable: plain black, plain red-brown, black with red lines, or black with orange spots.",
+  "lg": "plump",
+  "l": "Smooth and plump with a dark head and collar. Body colour ranged from pinkish-brown to olive and salmon between records, so this may be more than one species.",
+  "e": "same",
+  "h": "",
+  "ap": [
+   {
+    "i": "426322281",
+    "w": "Emily Sonter",
+    "c": "CC-BY-NC",
+    "o": "04ddcdac-3784-49e5-9698-f472ed0fa085",
+    "d": "2024-09-02",
+    "f": "074"
+   },
+   {
+    "i": "43091595",
+    "w": "Martin Lagerwey",
+    "c": "CC-BY-NC-SA",
+    "o": "4e1819d7-0032-4307-8a78-77bafa379be5",
+    "d": "2018-12-23",
+    "f": "079"
+   },
+   {
+    "i": "40845927",
+    "w": "Glenda Walter",
+    "c": "CC-BY-NC-SA",
+    "o": "e216784d-594d-4a83-adcf-b18cad874792",
+    "d": "2019-04-07",
+    "f": "071"
+   },
+   {
+    "i": "721108060",
+    "w": "dawn neylan",
+    "c": "CC-BY-NC",
+    "o": "11e9a41c-9b25-4133-8107-10e18de496ff",
+    "d": "2026-08-17",
+    "f": "199"
+   }
+  ],
+  "lp": [
+   {
+    "i": "43091891",
+    "w": "Martin Lagerwey",
+    "c": "CC-BY-NC-SA",
+    "o": "0644eb3b-a60c-4e6d-9376-52f8bbf570e8",
+    "d": "2018-11-12",
+    "f": "085"
+   },
+   {
+    "i": "399730876",
+    "w": "Gunter Maywald",
+    "c": "CC-BY-NC",
+    "o": "6f8d32b3-0d47-4f96-b56c-c0c11643d393",
+    "d": "2021-12-03",
+    "f": "066"
+   },
+   {
+    "i": "43098590",
+    "w": "Martin Lagerwey",
+    "c": "CC-BY-NC-SA",
+    "o": "da9ee3de-7edd-4416-af60-223761121902",
+    "d": "2015-12-22",
+    "f": "132"
+   }
+  ],
+  "r": 292,
+  "t": 7
+ },
+ {
+  "n": "nigrita",
+  "g": "black",
+  "a": "Plain black. Only one agreed record.",
+  "lg": "",
+  "l": "",
+  "e": "",
+  "h": "",
+  "ap": [
+   {
+    "i": "469217612",
+    "w": "Brittany Porter",
+    "c": "CC-BY-NC",
+    "o": "f87d1e75-f988-485e-b2fc-f7c1ced8e839",
+    "d": "2025-02-09",
+    "f": "160"
+   }
+  ],
+  "lp": [],
+  "r": 1,
+  "t": 0
+ },
+ {
+  "n": "nigrovittata",
+  "g": "lines",
+  "a": "Orange-brown with fine dark lines and a plain orange-brown pronotum.",
+  "lg": "",
+  "l": "",
+  "e": "",
+  "h": "",
+  "ap": [
+   {
+    "i": "173777097",
+    "w": "Pete Woodall",
+    "c": "CC-BY-NC",
+    "o": "1109314a-7e4e-480e-a358-3675636ef474",
+    "d": "2021-12-07",
+    "f": "012"
+   },
+   {
+    "i": "147656337",
+    "w": "Pete Woodall",
+    "c": "CC-BY-NC",
+    "o": "29077376-11f9-4236-b020-40f0cce1bd52",
+    "d": "2018-10-22",
+    "f": "007"
+   }
+  ],
+  "lp": [],
+  "r": 14,
+  "t": 0
+ },
+ {
+  "n": "nobilitata",
+  "g": "jewel",
+  "a": "Red and dark blue mosaic with yellow patches. Mostly Tasmanian records.",
+  "lg": "",
+  "l": "",
+  "e": "",
+  "h": "",
+  "ap": [
+   {
+    "i": "477514844",
+    "w": "Gunter Maywald",
+    "c": "CC-BY-NC",
+    "o": "e7c6bbdc-5aa7-47fb-928a-1d2228142c6b",
+    "d": "2025-02-13",
+    "f": "167"
+   },
+   {
+    "i": "43092368",
+    "w": "Martin Lagerwey",
+    "c": "CC-BY-NC-SA",
+    "o": "6291e835-99e4-4d32-999e-bd2c29f72cf9",
+    "d": "2018-02-08",
+    "f": "090"
+   }
+  ],
+  "lp": [],
+  "r": 189,
+  "t": 8
+ },
+ {
+  "n": "nucea",
+  "g": "olive",
+  "a": "Olive-tan to red-brown with fine lines, often with a dark front. Can be confused with bimaculata.",
+  "lg": "",
+  "l": "",
+  "e": "",
+  "h": "",
+  "ap": [
+   {
+    "i": "494462097",
+    "w": "Gunter Maywald",
+    "c": "CC-BY-NC",
+    "o": "9f6c6b54-cd50-4299-89f9-a16e91719e35",
+    "d": "2025-03-04",
+    "f": "178"
+   },
+   {
+    "i": "511822884",
+    "w": "gregmccroary",
+    "c": "CC-BY-NC",
+    "o": "51093c2d-0948-4735-8191-e7ad3ee155cf",
+    "d": "2024-11-24",
+    "f": "179"
+   }
+  ],
+  "lp": [],
+  "r": 35,
+  "t": 11,
+  "k": [
+   70989630,
+   0
+  ]
+ },
+ {
+  "n": "nupta",
+  "g": "dots",
+  "a": "Cream to tan with rows of dark dashes, on fine-leaved shrubs.",
+  "lg": "",
+  "l": "",
+  "e": "",
+  "h": "",
+  "ap": [
+   {
+    "i": "236699574",
+    "w": "Tony Eales",
+    "c": "CC-BY-SA",
+    "o": "3c3ba822-531a-483e-b97d-befa6cb7cb9f",
+    "d": "2022-10-12",
+    "f": "021"
+   },
+   {
+    "i": "707075243",
+    "w": "Shaun",
+    "c": "CC-BY-NC",
+    "o": "86b8031d-326a-4548-8867-62017495c1f3",
+    "d": "2026-07-29",
+    "f": "198"
+   }
+  ],
+  "lp": [],
+  "r": 6,
+  "t": 0
+ },
+ {
+  "n": "obliterata",
+  "g": "soft",
+  "a": "Yellow with bold black marbling, or brown with pale streaks. On fine-leaved shrubs in most photos.",
+  "lg": "green",
+  "l": "Yellow-green, smooth, faintly spotted, with a pale orange head. On a fine-leaved shrub.",
+  "e": "same",
+  "h": "",
+  "ap": [
+   {
+    "i": "341372594",
+    "w": "Gunter Maywald",
+    "c": "CC-BY-NC",
+    "o": "f522eec5-06d4-4cb8-a4c6-0783e5e00d80",
+    "d": "2023-11-27",
+    "f": "061"
+   },
+   {
+    "i": "236894634",
+    "w": "corunastylis",
+    "c": "CC0",
+    "o": "7bcfb180-60b1-4e66-8693-4ef8f66deeaf",
+    "d": "2022-10-01",
+    "f": "022"
+   }
+  ],
+  "lp": [
+   {
+    "i": "43092910",
+    "w": "Martin Lagerwey",
+    "c": "CC-BY-NC-SA",
+    "o": "8c345d8f-e3f8-4549-8c4c-451d815f040e",
+    "d": "2017-12-29",
+    "f": "097"
+   }
+  ],
+  "r": 85,
+  "t": 12
+ },
+ {
+  "n": "octolineata",
+  "g": "stripes",
+  "a": "Large, black to dark red with narrow red lines.",
+  "lg": "",
+  "l": "",
+  "e": "",
+  "h": "About 18 mm; the largest leaf beetle the Brisbane Insects authors had found [bris].",
+  "ap": [
+   {
+    "i": "176121202",
+    "w": "Samantha Vassella",
+    "c": "CC-BY-NC",
+    "o": "46576608-250a-4d9c-a997-600915572785",
+    "d": "2022-01-16",
+    "f": "013"
+   },
+   {
+    "i": "11943431",
+    "w": "Victor W Fazio III",
+    "c": "CC-BY-NC",
+    "o": "52d61de4-dbe8-4716-8413-4fe52dad24d3",
+    "d": "2017-11-21",
+    "f": "003"
+   }
+  ],
+  "lp": [],
+  "r": 65,
+  "t": 4
+ },
+ {
+  "n": "octomaculata",
+  "g": "spots",
+  "a": "Orange with black spots, or black with orange blotches. Northern Australia.",
+  "lg": "bristly",
+  "l": "Glossy brown with long black hairs on raised bumps, and a yellow-brown band behind the head.",
+  "e": "same",
+  "h": "About 10 mm [bris].",
+  "ap": [
+   {
+    "i": "167097264",
+    "w": "donnamareetomkinson",
+    "c": "CC-BY-NC",
+    "o": "81387231-944b-4c81-a0be-4566343fe397",
+    "d": "2021-11-01",
+    "f": "010"
+   },
+   {
+    "i": "342340875",
+    "w": "simono",
+    "c": "CC-BY-NC",
+    "o": "227e7545-8e3a-435f-b27a-cb9b3f6a7749",
+    "d": "2023-12-21",
+    "f": "062"
+   },
+   {
+    "i": "412529828",
+    "w": "simono",
+    "c": "CC-BY-NC",
+    "o": "95d3f511-77fd-46b5-8446-539f665de6cc",
+    "d": "2024-07-27",
+    "f": "072"
+   }
+  ],
+  "lp": [
+   {
+    "i": "43096712",
+    "w": "Martin Lagerwey",
+    "c": "CC-BY-NC-SA",
+    "o": "345a1704-9271-4f93-911d-9c70f5b85635",
+    "d": "2016-05-27",
+    "f": "124"
+   }
+  ],
+  "r": 65,
+  "t": 0
+ },
+ {
+  "n": "octosignata",
+  "g": "spots",
+  "a": "Black with small, separate orange or red spots. The pronotum and the rim are black.",
+  "lg": "",
+  "l": "",
+  "e": "",
+  "h": "",
+  "ap": [
+   {
+    "i": "81565902",
+    "w": "Bunyip",
+    "c": "CC-BY-NC",
+    "o": "1671006e-768d-47c8-921e-da12fc17d1a3",
+    "d": "2020-06-28",
+    "f": "202"
+   },
+   {
+    "i": "43102482",
+    "w": "Martin Lagerwey",
+    "c": "CC-BY-NC-SA",
+    "o": "6d15bf4f-7f44-419a-82f6-de67f4311378",
+    "d": "2015-08-14",
+    "f": "140"
+   }
+  ],
+  "lp": [],
+  "r": 188,
+  "t": 40,
+  "k": [
+   420173139,
+   0
+  ]
+ },
+ {
+  "n": "philomela",
+  "g": "red",
+  "a": "Red to orange, either plain or finely speckled with cream.",
+  "lg": "",
+  "l": "",
+  "e": "",
+  "h": "",
+  "ap": [
+   {
+    "i": "478006854",
+    "w": "Gunter Maywald",
+    "c": "CC-BY-NC",
+    "o": "5ad79c07-f297-423e-bf94-ea7310469f36",
+    "d": "2025-02-13",
+    "f": "171"
+   },
+   {
+    "i": "43094436",
+    "w": "Martin Lagerwey",
+    "c": "CC-BY-NC-SA",
+    "o": "38dbae2a-efbb-4dcc-abc6-3543658aa627",
+    "d": "2017-01-31",
+    "f": "111"
+   }
+  ],
+  "lp": [],
+  "r": 11,
+  "t": 1
+ },
+ {
+  "n": "pictipes",
+  "g": "soft",
+  "a": "Yellow-green to gold with red on the shoulders and along the rim.",
+  "lg": "dots",
+  "l": "Orange head, black collar and white to yellow body with bold rows of black dots. The most distinctive larva here.",
+  "e": "id",
+  "h": "",
+  "ap": [
+   {
+    "i": "164866020",
+    "w": "debtaylor142",
+    "c": "CC-BY-NC",
+    "o": "fe78f1ea-5d7e-45d9-af60-44dbb9bfa574",
+    "d": "2021-10-22",
+    "f": "009"
+   },
+   {
+    "i": "43105389",
+    "w": "Martin Lagerwey",
+    "c": "CC-BY-NC-SA",
+    "o": "c9003d28-b247-453d-b13d-2b215406cae9",
+    "d": "2015-02-16",
+    "f": "141"
+   }
+  ],
+  "lp": [
+   {
+    "i": "43093636",
+    "w": "Martin Lagerwey",
+    "c": "CC-BY-NC-SA",
+    "o": "2c21a951-4fe1-43cf-bb12-ad8c9b631374",
+    "d": "2017-10-30",
+    "f": "102"
+   },
+   {
+    "i": "176243362",
+    "w": "Rebecca Stroud",
+    "c": "CC-BY-NC",
+    "o": "9c299dc2-54ab-4afb-b7f3-5c5b7f4461b6",
+    "d": "2022-01-17",
+    "f": "014"
+   }
+  ],
+  "r": 65,
+  "t": 13
+ },
+ {
+  "n": "purpureoviridis",
+  "g": "black",
+  "a": "Metallic purple and green.",
+  "lg": "",
+  "l": "",
+  "e": "",
+  "h": "",
+  "ap": [
+   {
+    "i": "256829208",
+    "w": "Gunter Maywald",
+    "c": "CC-BY-NC",
+    "o": "dcea20d4-408b-4370-87fa-60b89d722fc9",
+    "d": "2004-03-20",
+    "f": "047"
+   }
+  ],
+  "lp": [],
+  "r": 6,
+  "t": 0
+ },
+ {
+  "n": "remota",
+  "g": "plain",
+  "a": "Plain yellow. Only one agreed record.",
+  "lg": "",
+  "l": "",
+  "e": "",
+  "h": "",
+  "ap": [
+   {
+    "i": "43098759",
+    "w": "Martin Lagerwey",
+    "c": "CC-BY-NC-SA",
+    "o": "53302509-d92f-48d3-a3c8-c72c5ec71b1f",
+    "d": "2015-12-11",
+    "f": "133"
+   }
+  ],
+  "lp": [],
+  "r": 1,
+  "t": 0
+ },
+ {
+  "n": "rufipes",
+  "g": "black",
+  "a": "Dark bronze to purple-black, with paler reddish legs.",
+  "lg": "",
+  "l": "",
+  "e": "",
+  "h": "",
+  "ap": [
+   {
+    "i": "43099318",
+    "w": "Martin Lagerwey",
+    "c": "CC-BY-NC-SA",
+    "o": "0d0bf009-d25d-440d-950e-22f88275bcf1",
+    "d": "2015-11-09",
+    "f": "134"
+   },
+   {
+    "i": "252971327",
+    "w": "Gunter Maywald",
+    "c": "CC-BY-NC",
+    "o": "c2f0e1ca-6e30-426e-ad47-56b08123f82a",
+    "d": "2004-12-12",
+    "f": "035"
+   }
+  ],
+  "lp": [],
+  "r": 49,
+  "t": 6,
+  "k": [
+   29243175,
+   1
+  ]
+ },
+ {
+  "n": "rufobrunnea",
+  "g": "red",
+  "a": "Plain, glossy deep red, with black legs and a black underside.",
+  "lg": "bristly",
+  "l": "Olive-yellow with rows of dark bumps carrying stiff hairs, and a dark head.",
+  "e": "id",
+  "h": "Yellow-green eggs laid side by side in a double row were photographed beside an adult.",
+  "ap": [
+   {
+    "i": "43095277",
+    "w": "Martin Lagerwey",
+    "c": "CC-BY-NC-SA",
+    "o": "76dfaade-eed2-406d-ab80-56450b7bce38",
+    "d": "2016-11-09",
+    "f": "119"
+   },
+   {
+    "i": "242851800",
+    "w": "Reiner Richter",
+    "c": "CC-BY-NC-SA",
+    "o": "b6989723-1861-464a-b9bc-8e2f015fd92d",
+    "d": "2022-11-06",
+    "f": "025"
+   }
+  ],
+  "lp": [
+   {
+    "i": "43092209",
+    "w": "Martin Lagerwey",
+    "c": "CC-BY-NC-SA",
+    "o": "539b73ae-d28f-41cf-a39e-a391342d2d52",
+    "d": "2018-03-22",
+    "f": "087"
+   }
+  ],
+  "r": 41,
+  "t": 6
+ },
+ {
+  "n": "selmani",
+  "g": "jewel",
+  "a": "Red to purple-brown with gold streaks and a ring of gold spots towards the rear.",
+  "lg": "line",
+  "l": "Dark, with paler stripes along the sides and a black head. Young ones are pale yellow-green.",
+  "e": "pub",
+  "h": "Adults 7 to 9 mm, larvae to 12.5 mm. Tasmania, Ireland and Britain. Favours E. nitens and other blue-leaved eucalypts [selm].",
+  "ap": [
+   {
+    "i": "477917890",
+    "w": "Gunter Maywald",
+    "c": "CC-BY-NC",
+    "o": "1a936673-a960-4cd1-973e-482c9863b036",
+    "d": "2025-02-13",
+    "f": "169"
+   },
+   {
+    "i": "232086053",
+    "w": "Rupert Lees",
+    "c": "CC-BY",
+    "o": "819f33ec-69a6-4bc1-ab0f-9287091ec010",
+    "d": "2022-06-28",
+    "f": "019"
+   }
+  ],
+  "lp": [
+   {
+    "i": "141675619",
+    "w": "Hauke Koch",
+    "c": "CC-BY-NC",
+    "o": "d6cada21-cce7-4573-849f-78a3d9c29f13",
+    "d": "2021-07-07",
+    "x": "cropped",
+    "f": "006"
+   }
+  ],
+  "r": 59,
+  "t": 0,
+  "b": 1
+ },
+ {
+  "n": "semifumata",
+  "g": "speckled",
+  "a": "Cream and brown marbled in long, broken streaks.",
+  "lg": "dots",
+  "l": "Grey-tan with many fine dark dots, darker at both ends.",
+  "e": "same",
+  "h": "About 8 mm. Found on red bottlebrush [bris].",
+  "ap": [
+   {
+    "i": "608012899",
+    "w": "kw841432",
+    "c": "CC-BY-NC",
+    "o": "075d0876-e273-44fb-9f0a-90f47e83e194",
+    "d": "2026-01-15",
+    "f": "190"
+   },
+   {
+    "i": "43105526",
+    "w": "Martin Lagerwey",
+    "c": "CC-BY-NC-SA",
+    "o": "afd84305-9a77-4215-bd14-668f61ecd4e6",
+    "d": "2015-02-01",
+    "f": "142"
+   }
+  ],
+  "lp": [
+   {
+    "i": "43099723",
+    "w": "Martin Lagerwey",
+    "c": "CC-BY-NC-SA",
+    "o": "2561a2a5-555e-479b-8c3c-b30bbabeeb09",
+    "d": "2015-11-03",
+    "f": "135"
+   }
+  ],
+  "r": 218,
+  "t": 19
+ },
+ {
+  "n": "semivittata",
+  "g": "stripes",
+  "a": "Black to dark red with narrow bright red lines. Close to octolineata.",
+  "lg": "",
+  "l": "",
+  "e": "",
+  "h": "",
+  "ap": [
+   {
+    "i": "43094858",
+    "w": "Martin Lagerwey",
+    "c": "CC-BY-NC-SA",
+    "o": "1645691f-a935-43d4-8f9a-eeefa336f8af",
+    "d": "2016-12-27",
+    "f": "116"
+   },
+   {
+    "i": "43098348",
+    "w": "Martin Lagerwey",
+    "c": "CC-BY-NC-SA",
+    "o": "f97da83e-08eb-46eb-8f3b-090283374193",
+    "d": "2016-01-09",
+    "f": "131"
+   }
+  ],
+  "lp": [],
+  "r": 63,
+  "t": 11
+ },
+ {
+  "n": "sexpustulata",
+  "g": "spots",
+  "a": "Black with large round orange or yellow spots, which can spread to cover the wing covers. No orange border, unlike beata.",
+  "lg": "bristly",
+  "l": "Yellow-tan to orange, thickly covered with stiff hairs, with rows of dark bumps when older.",
+  "e": "reared",
+  "h": "About 12 mm [bris]. Newly emerged adults are plain orange-tan.",
+  "ap": [
+   {
+    "i": "150823089",
+    "w": "Natasha Taylor",
+    "c": "CC-BY",
+    "o": "253ef36a-9277-47bd-aa0e-1b6f21f288c7",
+    "d": "2021-08-14",
+    "f": "008"
+   },
+   {
+    "i": "66342280",
+    "w": "Glenda Walter",
+    "c": "CC-BY-NC",
+    "o": "33323095-69a8-4ced-8774-aa2bb1ee2e90",
+    "d": "2020-04-08",
+    "f": "196"
+   },
+   {
+    "i": "43091220",
+    "w": "Martin Lagerwey",
+    "c": "CC-BY-NC-SA",
+    "o": "1e8ba038-bd2e-4c3b-84f7-2b9ff53ce811",
+    "d": "2019-03-18",
+    "f": "078"
+   }
+  ],
+  "lp": [
+   {
+    "i": "240029208",
+    "w": "donnamareetomkinson",
+    "c": "CC-BY-NC",
+    "o": "09734c8f-b314-4c36-bcc7-84d63b5a4e57",
+    "d": "2022-10-28",
+    "f": "023"
+   },
+   {
+    "i": "444503145",
+    "w": "donnamareetomkinson",
+    "c": "CC-BY-NC",
+    "o": "00af03f7-eb27-4b4d-87ad-a933580e2cee",
+    "d": "2024-10-08",
+    "f": "150"
+   }
+  ],
+  "r": 403,
+  "t": 10
+ },
+ {
+  "n": "simsoni",
+  "g": "soft",
+  "a": "Lime green to orange with red marks at the front.",
+  "lg": "",
+  "l": "",
+  "e": "",
+  "h": "",
+  "ap": [
+   {
+    "i": "43108392",
+    "w": "Martin Lagerwey",
+    "c": "CC-BY-NC-SA",
+    "o": "4cca8521-385a-4279-8c08-0c2d23fa2855",
+    "d": "2014-08-27",
+    "f": "145"
+   },
+   {
+    "i": "248668450",
+    "w": "tony_d",
+    "c": "CC-BY-NC",
+    "o": "07abcb36-fb28-479f-8042-35e1d341d278",
+    "d": "2022-12-16",
+    "f": "029"
+   }
+  ],
+  "lp": [],
+  "r": 49,
+  "t": 5
+ },
+ {
+  "n": "stictica",
+  "g": "speckled",
+  "a": "Grey to tan with scattered small dark dots.",
+  "lg": "",
+  "l": "",
+  "e": "",
+  "h": "",
+  "ap": [
+   {
+    "i": "343551068",
+    "w": "Gunter Maywald",
+    "c": "CC-BY-NC",
+    "o": "69db464c-61be-469c-a237-012a057d830d",
+    "d": "2023-12-27",
+    "f": "063"
+   },
+   {
+    "i": "454349413",
+    "w": "Gunter Maywald",
+    "c": "CC-BY-NC",
+    "o": "9276caca-e96d-4e8a-94e8-62d1b310d313",
+    "d": "2024-11-20",
+    "f": "154"
+   }
+  ],
+  "lp": [],
+  "r": 7,
+  "t": 0
+ },
+ {
+  "n": "stygia",
+  "g": "stripes",
+  "a": "Orange or red with black streaks, dark with red streaks, or plain orange.",
+  "lg": "",
+  "l": "",
+  "e": "",
+  "h": "",
+  "ap": [
+   {
+    "i": "43097930",
+    "w": "Martin Lagerwey",
+    "c": "CC-BY-NC-SA",
+    "o": "29d2d50d-3bf7-43ad-b30a-da433e90c66d",
+    "d": "2016-01-26",
+    "f": "128"
+   },
+   {
+    "i": "260085398",
+    "w": "Gunter Maywald",
+    "c": "CC-BY-NC",
+    "o": "326b5651-5864-4313-8be2-51b65847c236",
+    "d": "2003-12-27",
+    "f": "049"
+   },
+   {
+    "i": "43097942",
+    "w": "Martin Lagerwey",
+    "c": "CC-BY-NC-SA",
+    "o": "597de179-be63-452d-a323-4909a755f00c",
+    "d": "2016-01-26",
+    "f": "129"
+   }
+  ],
+  "lp": [],
+  "r": 20,
+  "t": 4
+ },
+ {
+  "n": "subcostata",
+  "g": "lines",
+  "a": "Brown with raised fine lines and a broad pale rim. Tasmania.",
+  "lg": "",
+  "l": "",
+  "e": "",
+  "h": "",
+  "ap": [
+   {
+    "i": "484899466",
+    "w": "Gunter Maywald",
+    "c": "CC-BY-NC",
+    "o": "492d4cff-24e6-4aed-9dd1-0b04cb126ebb",
+    "d": "2025-02-24",
+    "f": "174"
+   },
+   {
+    "i": "477942513",
+    "w": "Gunter Maywald",
+    "c": "CC-BY-NC",
+    "o": "875d0561-c4c8-4893-ac8f-7cea39a960a4",
+    "d": "2025-02-13",
+    "f": "170"
+   }
+  ],
+  "lp": [],
+  "r": 14,
+  "t": 0
+ },
+ {
+  "n": "tessellata",
+  "g": "speckled",
+  "a": "Pale with a dark chequered pattern. Only two agreed records.",
+  "lg": "",
+  "l": "",
+  "e": "",
+  "h": "",
+  "ap": [
+   {
+    "i": "177094111",
+    "w": "Arthur Chapman",
+    "c": "CC-BY-NC-SA",
+    "o": "6eaabaca-625e-44aa-995d-2350d3051026",
+    "d": "2021-09-13",
+    "f": "015"
+   }
+  ],
+  "lp": [],
+  "r": 2,
+  "t": 0,
+  "k": [
+   35525879,
+   1
+  ]
+ },
+ {
+  "n": "tigrina",
+  "g": "speckled",
+  "a": "Tan, densely mottled with dark brown.",
+  "lg": "",
+  "l": "",
+  "e": "",
+  "h": "The tea tree pyrgo beetle, a pest of Melaleuca alternifolia [tig].",
+  "ap": [
+   {
+    "i": "282906995",
+    "w": "Gunter Maywald",
+    "c": "CC-BY-NC",
+    "o": "123ea22d-a8c1-474e-9422-7ca16eeb09db",
+    "d": "2023-05-06",
+    "f": "051"
+   },
+   {
+    "i": "444672390",
+    "w": "Gunter Maywald",
+    "c": "CC-BY-NC",
+    "o": "94a79360-52af-49df-b5c2-159faeda137b",
+    "d": "2024-10-08",
+    "f": "151"
+   }
+  ],
+  "lp": [],
+  "r": 33,
+  "t": 0,
+  "k": [
+   293323922,
+   0
+  ]
+ },
+ {
+  "n": "trimaculata",
+  "g": "lines",
+  "a": "Tan to pink with fine dark lines and a few black dashes near the front.",
+  "lg": "",
+  "l": "",
+  "e": "",
+  "h": "",
+  "ap": [
+   {
+    "i": "43092595",
+    "w": "Martin Lagerwey",
+    "c": "CC-BY-NC-SA",
+    "o": "ddacaf7e-2450-40cf-8009-e2a4920a00c8",
+    "d": "2018-01-20",
+    "f": "092"
+   },
+   {
+    "i": "43091817",
+    "w": "Martin Lagerwey",
+    "c": "CC-BY-NC-SA",
+    "o": "baafe689-8afe-4fa7-953c-5ac1ec4c14df",
+    "d": "2018-11-12",
+    "f": "082"
+   }
+  ],
+  "lp": [],
+  "r": 8,
+  "t": 2
+ },
+ {
+  "n": "variabilis",
+  "g": "lines",
+  "a": "Orange with black lines that merge into irregular black blotches.",
+  "lg": "",
+  "l": "",
+  "e": "",
+  "h": "",
+  "ap": [
+   {
+    "i": "126483488",
+    "w": "Ellura Sanctuary",
+    "c": "CC-BY-NC",
+    "o": "e2dec911-7830-4618-be89-8d8256ee94b0",
+    "d": "2021-05-02",
+    "f": "005"
+   },
+   {
+    "i": "43096843",
+    "w": "Martin Lagerwey",
+    "c": "CC-BY-NC-SA",
+    "o": "6272b00b-3e40-49a3-9f9e-ac7eec97eb29",
+    "d": "2016-04-13",
+    "f": "125"
+   }
+  ],
+  "lp": [],
+  "r": 18,
+  "t": 0
+ },
+ {
+  "n": "vittata",
+  "g": "jewel",
+  "a": "Yellow stripes on blue, green or red, with a red-brown front.",
+  "lg": "",
+  "l": "",
+  "e": "",
+  "h": "",
+  "ap": [
+   {
+    "i": "252848480",
+    "w": "Gunter Maywald",
+    "c": "CC-BY-NC",
+    "o": "4fe2ce4b-c955-46e9-a697-62cee0a3f257",
+    "d": "2004-12-12",
+    "f": "034"
+   },
+   {
+    "i": "484897847",
+    "w": "Gunter Maywald",
+    "c": "CC-BY-NC",
+    "o": "a89e7d73-c30e-4f3b-97de-2b64ece25a4f",
+    "d": "2025-02-24",
+    "f": "173"
+   }
+  ],
+  "lp": [],
+  "r": 22,
+  "t": 5
+ }
+]
