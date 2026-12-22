@@ -47,4 +47,4 @@ node scripts/embed-data.js
 node scripts/make-pdf.js
 ```
 
-In `species.json`, `n` is the species name, `g` the adult pattern group, `a` the adult description, `lg` the larva group, `l` the larva description, `e` the evidence for the larva's identity, `h` hosts and notes, `ap` and `lp` the adult and larva photos, `r` all agreed records, and `t` those in the Southern Tablelands box.
+In `species.json`, `n` is the species name, `g` the adult pattern group, `a` the adult description, `lg` the larva group, `l` the larva description, `e` the evidence for the larva's identity, `h` hosts and notes, `ap` and `lp` the adult and larva photos, `b` public COI (1 for the standard barcode, 2 for the second half of the gene only), `m` public nuclear genes, `r` all agreed records, and `t` those in the Southern Tablelands box.
