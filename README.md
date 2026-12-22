@@ -4,6 +4,8 @@ Photo identification key to eucalyptus leaf beetles in the genus *Paropsisterna*
 
 **Open the key: https://jborevitz.github.io/EucBeetle/**
 
+**Read the sequencing plan: [Nuclear barcodes for matching larvae to adults](https://jborevitz.github.io/EucBeetle/nuclear-barcodes.html)**
+
 - Adults of 74 species, with larvae for 24 of them. Filter by adult pattern, larva type, region or name.
 - Life cycle, development time and season charts.
 - A list of the species whose larvae most need collecting around the ACT and Monaro.

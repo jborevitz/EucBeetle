@@ -1,0 +1,241 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Nuclear barcodes for matching Paropsisterna larvae to adults</title>
+<meta name="description" content="Which nuclear genes to add to COI when matching Paropsisterna leaf beetle larvae to adults, with primers and a pilot plan.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Alegreya+Sans:ital,wght@0,400;0,700;0,800;1,400&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#101714);--ink:light-dark(#17201c,#e9efe9);--mut:light-dark(#56635c,#a3b1a8);--leaf:light-dark(#c9dccb,#20392f);--leafink:light-dark(#12291f,#e2f0e4);--line:light-dark(#d5ddd6,#2d3a34);--acc:light-dark(#b93a12,#ff8a5c);--on:light-dark(#fff,#17201c)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.5 "Alegreya Sans",Calibri,sans-serif}
+.band{padding:18px max(4vw,16px)}.in{max-width:980px;margin:auto}.leaf{background:var(--leaf);color:var(--leafink);padding-block:clamp(24px,4vw,44px)}
+h1{font-size:clamp(32px,5vw,46px);line-height:1.08;margin:10px 0 12px;font-weight:800}h2{font-size:28px;line-height:1.15;margin:14px 0 10px;font-weight:800}h3{font-size:21px;margin:26px 0 8px;font-weight:800}
+p,ul{max-width:70ch;margin:0 0 12px}ul{padding-left:1.2em}li{margin-bottom:8px}a{color:inherit;text-underline-offset:3px}
+.tw{overflow-x:auto;margin:0 0 18px}table{border-collapse:collapse;width:100%;min-width:620px;font-size:16px;line-height:1.35}th,td{text-align:left;vertical-align:top;padding:8px 14px 8px 0;border-bottom:1px solid var(--line)}th{border-bottom:2px solid var(--ink)}code{font-size:14px;white-space:nowrap}
+:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+</style></head><body>
+<header class="band leaf"><div class="in"><a href="./"><b>← Paropsisterna image key</b></a>
+<h1>Nuclear barcodes for matching Paropsisterna larvae to adults</h1><p>22 December 2026</p>
+<p>Extend COI to about 1.5 kb and add two nuclear genes: <strong>CAD (about 2 kb) first, then EF1α (about 1.1 kb)</strong>. Both already have public Paropsisterna sequences to match against, and CAD varies most between species. Test the primers on known adults before ordering for the whole project.</p>
+</div></header>
+<main>
+<section class="band"><div class="in"><h2 id="why-coi-needs-a-nuclear-partner">Why COI needs a nuclear partner</h2>
+<p>COI should place most larvae. In Tasmania it confirmed the field identifications of parasitised larvae from several paropsine species (<a href="https://doi.org/10.1371/journal.pone.0201276">Peixoto 2018</a>). Across Euro-Mediterranean leaf beetles it identified about 94% of sequences correctly (<a href="https://doi.org/10.1038/s41598-018-31545-9">Magoga 2018</a>).</p>
+<p>It can fail where close species have hybridised. In <em>Gonioctena</em> leaf beetles, 27 individuals that were clearly <em>G. intermedia</em> by nuclear genes carried <em>G. quinquepunctata</em> mitochondria (<a href="https://doi.org/10.1016/j.ympev.2014.05.003">Quinzin 2014</a>). COI alone would have misnamed them.</p>
+</div></section>
+<section class="band"><div class="in"><h2 id="recommended-markers">Recommended markers</h2>
+<div class="tw" tabindex="0"><table>
+<thead>
+<tr>
+<th>Marker</th>
+<th>Amplicon</th>
+<th>Evidence</th>
+<th>Main risk</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1. CAD</td>
+<td>About 2.0 kb; fallback about 0.8 kb</td>
+<td>Separated every Paropsisterna species compared here. Grouped at least 91% of samples with their own species in five other beetle genera (<a href="https://doi.org/10.3390/d15070847">Gorring 2023</a>)</td>
+<td>Single-round PCR is patchy; nested PCR works better (<a href="https://doi.org/10.1016/j.ympev.2008.05.023">Wild 2008</a>)</td>
+</tr>
+<tr>
+<td>2. EF1α</td>
+<td>About 1.1 kb</td>
+<td>Public sequences for 19 named Paropsisterna species. Separated two close <em>Altica</em> leaf beetles when mitochondrial DNA did not (<a href="https://doi.org/10.1038/srep05436">Xue 2014</a>)</td>
+<td>Leaf beetles can carry a second copy of the gene</td>
+</tr>
+<tr>
+<td>3. Ribosomal 18S–ITS1–5.8S–ITS2–28S</td>
+<td>About 4.2 kb in insects</td>
+<td>Sequenced on nanopore; ITS diverged at rates closer to COI than 28S did (<a href="https://doi.org/10.1093/gigascience/giz006">Krehenwinkel 2019</a>)</td>
+<td>No public Paropsisterna ITS found; can amplify plant, mite or fungal DNA</td>
+</tr>
+<tr>
+<td>ITS2 alone</td>
+<td>About 350–460 bp</td>
+<td>Fixed difference between two <em>Altica</em> species (<a href="https://doi.org/10.1038/srep05436">Xue 2014</a>); the only marker to split two <em>Hydrobius</em> water beetles (<a href="https://doi.org/10.3897/zookeys.564.6558">Fossen 2016</a>)</td>
+<td>Short, with few differences between close species</td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="what-public-paropsisterna-sequences-show">What public Paropsisterna sequences show</h3>
+<p>Most of these records come from one Australian Chrysomelinae project by Jurado-Rivera and colleagues. The first table compares the same 90 between-species pairs, from 14 beetles, for every marker.</p>
+<div class="tw" tabindex="0"><table>
+<thead>
+<tr>
+<th>Marker</th>
+<th>Typical difference between species (median)</th>
+<th>Identical pairs, of 90</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>COI, second half</td>
+<td>13.9%</td>
+<td>0</td>
+</tr>
+<tr>
+<td>CAD, about 485 bp</td>
+<td>6.9%</td>
+<td>0</td>
+</tr>
+<tr>
+<td>EF1α, about 620 bp</td>
+<td>4.0%</td>
+<td>0</td>
+</tr>
+<tr>
+<td>28S, about 650 bp</td>
+<td>0.3%</td>
+<td>8</td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li><strong>Across all available pairs,</strong> CAD had no identical species pairs out of 134. EF1α had 2 out of 654, and one of those is <em>cloelia</em> with its synonym <em>variicollis</em>.</li>
+<li><strong>28S does not work here.</strong> It was identical in 171 of 690 species pairs.</li>
+<li><strong>Nuclear genes can add what COI misses.</strong> One <em>nobilitata</em> and one unnamed species differed at a single COI position, but at several CAD positions.</li>
+<li><strong>Few species have more than one beetle sequenced,</strong> so variation within species is still poorly known.</li>
+</ul>
+<h3 id="extend-coi-to-join-two-reference-sets">Extend COI to join two reference sets</h3>
+<p>The public COI records cover two halves of the gene that barely overlap. The standard barcode is the first half and is in GenBank for seven named species: <em>agricola</em>, <em>beata</em>, <em>bimaculata</em>, <em>cloelia</em>, <em>decolorata</em>, <em>m-fuscum</em> and <em>selmani</em>. The second half covers 19 named species, 13 of which lack the standard barcode there: <em>aurea</em>, <em>crocata</em>, <em>debilis</em>, <em>geniculata</em>, <em>laesa</em>, <em>lignea</em>, <em>liturata</em>, <em>nigerrima</em>, <em>nobilitata</em>, <em>rufipes</em>, <em>semifumata</em>, <em>sexpustulata</em> and <em>subcostata</em>. One 1.5 kb nanopore amplicon would match both sets. BOLD may hold more.</p>
+<p>The plant risk matters here because larvae will have eucalypt in the gut. In the nanopore study, a mealworm returned plant sequence from the ribosomal primers. Use leg or head tissue for that marker, or fall back to ITS2 alone.</p>
+<p>Do not rely on 28S alone. It was too conserved to separate species of <em>Eadya</em>, the wasps that parasitise these beetles (<a href="https://doi.org/10.1371/journal.pone.0201276">Peixoto 2018</a>). Keep topoisomerase I and wingless as spares; Wild 2008 lists primers for both.</p>
+</div></section>
+<section class="band"><div class="in"><h2 id="primers-to-pilot">Primers to pilot</h2>
+<div class="tw" tabindex="0"><table>
+<thead>
+<tr>
+<th>Marker</th>
+<th>Primer</th>
+<th>Sequence, 5′ to 3′</th>
+<th>Source</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>COI, long</td>
+<td>LCO1490, forward</td>
+<td><code>GGTCAACAAATCATAAAGATATTGG</code></td>
+<td>Standard barcode primer</td>
+</tr>
+<tr>
+<td>COI, long</td>
+<td>TL2-N-3014 (Pat), reverse</td>
+<td><code>TCCAATGCACTAATCTGCCATATTA</code></td>
+<td>Used for the public second-half records (<a href="https://doi.org/10.1098/rspb.2008.1264">Jurado-Rivera 2008</a>)</td>
+</tr>
+<tr>
+<td>CAD</td>
+<td>CD439F, forward</td>
+<td><code>TTCAGTGTACARTTYCAYCCHGARCAYAC</code></td>
+<td><a href="https://doi.org/10.1016/j.ympev.2008.05.023">Wild 2008</a></td>
+</tr>
+<tr>
+<td>CAD, long</td>
+<td>CD1098R2, reverse</td>
+<td><code>GCTATGTTGTTNGGNAGYTGDCCNCCCAT</code></td>
+<td><a href="https://doi.org/10.1016/j.ympev.2008.05.023">Wild 2008</a></td>
+</tr>
+<tr>
+<td>CAD, short or nested</td>
+<td>CD688R, reverse</td>
+<td><code>TGTATACCTAGAGGATCDACRTTYTCCATRTTRCA</code></td>
+<td><a href="https://doi.org/10.1016/j.ympev.2008.05.023">Wild 2008</a></td>
+</tr>
+<tr>
+<td>EF1α</td>
+<td>EFS149, forward</td>
+<td><code>GARAARGARGCNCARGARATGGG</code></td>
+<td><a href="https://doi.org/10.1371/journal.pone.0027834">Xue 2011</a></td>
+</tr>
+<tr>
+<td>EF1α</td>
+<td>EFA1106, reverse</td>
+<td><code>GTATATCCATTGGAAATTTGACCNGGRTGRTT</code></td>
+<td><a href="https://doi.org/10.1371/journal.pone.0027834">Xue 2011</a></td>
+</tr>
+<tr>
+<td>EF1α, inner</td>
+<td>efs303-chrysomelinae, forward</td>
+<td><code>CACAGAGATTTCATCAAGAAC</code></td>
+<td><a href="https://doi.org/10.1098/rspb.2008.1264">Jurado-Rivera 2008</a></td>
+</tr>
+<tr>
+<td>EF1α, inner</td>
+<td>efa923-chrysomelinae, reverse</td>
+<td><code>CGTTCTTAACGTTGAAACCAA</code></td>
+<td><a href="https://doi.org/10.1098/rspb.2008.1264">Jurado-Rivera 2008</a></td>
+</tr>
+<tr>
+<td>Ribosomal, long</td>
+<td>18S_F4, forward</td>
+<td><code>GGCTACCACATCYAARGAAGGCAGCAG</code></td>
+<td><a href="https://doi.org/10.1093/gigascience/giz006">Krehenwinkel 2019</a></td>
+</tr>
+<tr>
+<td>Ribosomal, long</td>
+<td>28S_R8, reverse</td>
+<td><code>TCGGCAGGTGAGTYGTTRCACAYTCCT</code></td>
+<td><a href="https://doi.org/10.1093/gigascience/giz006">Krehenwinkel 2019</a></td>
+</tr>
+<tr>
+<td>ITS2</td>
+<td>CAS5p8sFc, forward</td>
+<td><code>TGAACATCGACATTTYGAACGCACAT</code></td>
+<td><a href="https://doi.org/10.3897/zookeys.564.6558">Fossen 2016</a></td>
+</tr>
+<tr>
+<td>ITS2</td>
+<td>CAS28sB1d, reverse</td>
+<td><code>TTCTTTTCCTCCSCTTAYTRATATGCTTAA</code></td>
+<td><a href="https://doi.org/10.3897/zookeys.564.6558">Fossen 2016</a></td>
+</tr>
+</tbody>
+</table></div>
+<p>The CAD, EF1α and COI primers were compared by computer with the Colorado potato beetle (<em>Leptinotarsa</em>), a leaf beetle in the same subfamily whose genome is public:</p>
+<ul>
+<li><strong>CAD:</strong> the long pair spans 2,069 bp. Each primer has two mismatches, both away from the end that starts copying. A 2,011 bp CAD sequence also exists for <em>Chrysomela</em>, another beetle in the subfamily.</li>
+<li><strong>EF1α:</strong> the outer pair spans 1,115 bp in the copy that best matches Paropsisterna. A second copy has long introns and would give a product of about 4.3 kb, so check for one clean band and discard the longer product.</li>
+<li><strong>COI:</strong> the long pair spans 1,548 bp, with one or two mismatches per primer.</li>
+</ul>
+<p>No public Paropsisterna sequence covers the outer primer sites, so only a PCR test will settle whether they work.</p>
+<p>The two inner EF1α primers were designed for this beetle subfamily, so try them if the outer pair fails. Copy sequences from the source papers when ordering. Add the sample tags that the sequencing lab already uses to the 5′ ends.</p>
+</div></section>
+<section class="band"><div class="in"><h2 id="pilot-on-one-96-well-plate">Pilot on one 96-well plate</h2>
+<p>Run 22 beetles and 2 blanks for COI, EF1α, CAD and the ribosomal region, which fills 96 wells.</p>
+<ul>
+<li><strong>Known adults:</strong> two each of <em>agricola</em>, <em>bimaculata</em> and <em>selmani</em>, which already have public COI barcodes.</li>
+<li><strong>Hard cases:</strong> four <em>cloelia</em> and four <em>nigerrima</em> from different places. Tasmanian and New Zealand beetles then called <em>variicollis</em>, now in <em>cloelia</em>, differed by 1.6% in COI. <em>P. nigerrima</em> looks variable enough in photos to be more than one species.</li>
+<li><strong>Local target:</strong> two adult <em>octosignata</em>, the best first target near Canberra.</li>
+<li><strong>Larvae:</strong> six reared from, or collected with, adults of these species.</li>
+</ul>
+<p>A marker earns its place if it amplifies in at least 20 of the 22 beetles, groups each known species together and separates the known species. These thresholds are suggestions, not published standards.</p>
+</div></section>
+<section class="band"><div class="in"><h2 id="reading-the-results">Reading the results</h2>
+<ul>
+<li><strong>Call a larva matched</strong> when COI and both single-copy nuclear genes group it with the same adult species.</li>
+<li><strong>Flag it</strong> when COI and the nuclear genes disagree. That may mean hybridisation, shared ancestry, contamination or a missing adult reference.</li>
+<li><strong>Compare genes separately first.</strong> Joining them into one sequence hides the disagreements that matter.</li>
+<li><strong>Keep both copies of each nuclear gene.</strong> Beetles are diploid, so one consensus can blur two real versions. One nanopore pipeline warns that versions differing by under 3% can be merged (<a href="https://doi.org/10.1101/2024.12.11.628038">Bertelli 2024</a>, preprint).</li>
+<li><strong>Sequence nuclear genes more deeply than COI.</strong> COI needed as few as five reads on current chemistry (<a href="https://doi.org/10.1111/1755-0998.14028">Hebert 2024</a>). About 100 reads per nuclear amplicon is a cautious starting point, not a published minimum.</li>
+<li><strong>Pool by amplicon size.</strong> Shorter fragments tend to take more of the reads.</li>
+</ul>
+<p>These markers match a larva to a species. They do not show which adults were its parents.</p>
+</div></section>
+<section class="band"><div class="in"><h2 id="questions-for-the-sequencing-lab">Questions for the sequencing lab</h2>
+<ul>
+<li>Which scanner is it? The published DiversityScanner robot handled insects up to <a href="https://doi.org/10.1101/2021.05.17.444523">3 mm long</a>. Adults and older larvae would be too big for that version.</li>
+<li>Can the pipeline accept 1–4 kb amplicons and report two versions of a gene? COI pipelines often filter by length; one published run kept only 550–950 bp reads.</li>
+<li>Is the extraction non-destructive, so imaged specimens can be kept as vouchers?</li>
+</ul>
+</div></section>
+<section class="band"><div class="in"><h2 id="what-has-not-been-checked">What has not been checked</h2>
+<ul>
+<li>No PCR has been run. The primer comparison is with a related beetle, not Paropsisterna.</li>
+<li>No public CAD, EF1α or 28S sequence was found for <em>selmani</em>, and nothing at all for <em>octosignata</em>.</li>
+<li>No published use of the 2 kb CAD fragment or the 4.2 kb ribosomal fragment in Paropsisterna turned up.</li>
+<li>The EF1α records show coding sequence only. Whether Paropsisterna has an intron in this stretch is unknown.</li>
+<li>The papers were read as automatic summaries of their full text. Check primer sequences and exact numbers against the papers before ordering or citing.</li>
+</ul>
+<p>Sequence comparisons used GenBank and the European Nucleotide Archive on 22 December 2026.</p></div></section></main></body></html>
