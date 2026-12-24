@@ -6,6 +6,8 @@ Photo identification key to eucalyptus leaf beetles in the genus *Paropsisterna*
 
 **Read the sequencing plan: [Nuclear barcodes for matching larvae to adults](https://jborevitz.github.io/EucBeetle/nuclear-barcodes.html)**
 
+**Why it matters:** [Old species, or young spots?](https://jborevitz.github.io/EucBeetle/#why), [One tree, many genomes](https://jborevitz.github.io/EucBeetle/#onehealth) and [Forty-eight genes, one plate](https://jborevitz.github.io/EucBeetle/#primers). Or listen to [Ground Truth episode 15](https://github.com/jborevitz/regenpodcast).
+
 - Adults of 74 species, with larvae for 24 of them. Filter by adult pattern, larva type, region or name.
 - Life cycle, development time and season charts.
 - A list of the species whose larvae most need collecting around the ACT and Monaro.
@@ -38,6 +40,8 @@ The photos were resized, and two were also cropped. The image files carry a Cont
 | Path | Contents |
 |---|---|
 | `docs/` | The website: page, photos, PDF and photo credits |
+| `docs/primers/` | The 48-gene primer table and 96-well plate layout. Not yet tested by PCR |
+| `tools/epic-primers/` | The primer design tool |
 | `data/species.json` | The species records: descriptions, photos and record counts |
 | `scripts/embed-data.js` | Copies `species.json` into the page and rewrites the photo credits |
 | `scripts/make-pdf.js` | Remakes the PDF (needs [Playwright](https://playwright.dev) with Chromium) |
